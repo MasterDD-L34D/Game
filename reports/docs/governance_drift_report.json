@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T07:10:06+00:00",
+  "generated_at": "2026-11-30T07:19:33+00:00",
   "summary": {
-    "total": 687,
+    "total": 666,
     "errors": 0,
-    "warnings": 687
+    "warnings": 666
   },
   "issues": [
     {
@@ -1341,20 +1341,8 @@
     {
       "level": "warning",
       "code": "stale_document",
-      "path": "docs/planning/2026-04-25-content-sprint-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
       "path": "docs/planning/2026-04-25-creature-concept-catalog.md",
       "message": "Documento stale: revisione scaduta il 2026-07-24"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-04-25-illuminator-orchestra-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
     },
     {
       "level": "warning",
@@ -1365,19 +1353,7 @@
     {
       "level": "warning",
       "code": "stale_document",
-      "path": "docs/planning/2026-04-25-museum-session-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
       "path": "docs/planning/2026-04-25-next-session-kickoff-m13-phase-b.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-04-25-parallel-sprint-jobs-wire-handoff.md",
       "message": "Documento stale: revisione scaduta il 2026-09-18"
     },
     {
@@ -1407,20 +1383,8 @@
     {
       "level": "warning",
       "code": "stale_document",
-      "path": "docs/planning/2026-04-25-workspace-audit-drift-fixes-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
       "path": "docs/planning/2026-04-26-leviatano-sprint-plan.md",
       "message": "Documento stale: revisione scaduta il 2026-07-25"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-04-26-next-session-handoff-M14-C.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
     },
     {
       "level": "warning",
@@ -1431,68 +1395,8 @@
     {
       "level": "warning",
       "code": "stale_document",
-      "path": "docs/planning/2026-04-26-vision-gap-sprint-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-04-27-bundle-b-recovery-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
       "path": "docs/planning/2026-04-27-forme-10-stadi-naming-spec.md",
       "message": "Documento stale: revisione scaduta il 2026-07-25"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-04-27-skiv-personal-sprint-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-04-27-sprint-1-5-autonomous-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-04-27-sprint-6-beast-bond-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-04-27-sprint-6-channel-resistance-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-04-27-sprint-7-beast-bond-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-04-27-sprint-8-ability-r3-r4-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-04-27-sprint-abgd-coordinated-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-04-27-status-effects-phase-a-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
     },
     {
       "level": "warning",
@@ -1521,12 +1425,6 @@
     {
       "level": "warning",
       "code": "stale_document",
-      "path": "docs/planning/2026-04-29-ermes-cleanup-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-07-28"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
       "path": "docs/planning/2026-04-29-ermes-codex-execution-brief.md",
       "message": "Documento stale: revisione scaduta il 2026-09-18"
     },
@@ -1545,25 +1443,7 @@
     {
       "level": "warning",
       "code": "stale_document",
-      "path": "docs/planning/2026-05-02-pulverator-ecology-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
       "path": "docs/planning/2026-05-04-plan-v3-drift-sync-godot-realtime.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-05-05-audit-triage-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-05-05-repo-content-audit-handoff.md",
       "message": "Documento stale: revisione scaduta il 2026-09-18"
     },
     {
@@ -1571,12 +1451,6 @@
       "code": "stale_document",
       "path": "docs/planning/2026-05-06-character-creation-port-godot-spec.md",
       "message": "Documento stale: revisione scaduta il 2026-09-18"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-05-06-ferrospora-pipeline-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-08-04"
     },
     {
       "level": "warning",
@@ -1593,18 +1467,6 @@
     {
       "level": "warning",
       "code": "stale_document",
-      "path": "docs/planning/2026-05-06-sessione-2-closure-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-05-06-sessione-closure-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
       "path": "docs/planning/2026-05-06-sprint-m6-godot-chip-spec.md",
       "message": "Documento stale: revisione scaduta il 2026-09-18"
     },
@@ -1612,18 +1474,6 @@
       "level": "warning",
       "code": "stale_document",
       "path": "docs/planning/2026-05-06-sprint-n-combo-upgrade-plan.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-05-07-cutover-handoff-alternative-qa.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-05-07-phase-a-handoff-next-session.md",
       "message": "Documento stale: revisione scaduta il 2026-09-18"
     },
     {
@@ -1646,6 +1496,18 @@
     },
     {
       "level": "warning",
+      "code": "frontmatter_registry_mismatch",
+      "path": "docs/archive/historical-snapshots/2026-04-05-sprint-handoffs/2026-05-09-fase1-2-handoff-next-session.md",
+      "message": "Campo doc_status differente tra frontmatter (active) e registry (historical_ref)"
+    },
+    {
+      "level": "warning",
+      "code": "frontmatter_registry_mismatch",
+      "path": "docs/archive/historical-snapshots/2026-04-05-sprint-handoffs/2026-05-09-sera-k4-b-4task-handoff.md",
+      "message": "Campo doc_status differente tra frontmatter (active) e registry (historical_ref)"
+    },
+    {
+      "level": "warning",
       "code": "stale_document",
       "path": "docs/planning/2026-05-09-status-effects-phase-a-audit.md",
       "message": "Documento stale: revisione scaduta il 2026-08-07"
@@ -1655,12 +1517,6 @@
       "code": "stale_document",
       "path": "docs/planning/2026-05-09-status-effects-phase-a-design.md",
       "message": "Documento stale: revisione scaduta il 2026-08-07"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-05-09-status-effects-phase-a-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
     },
     {
       "level": "warning",
@@ -1683,12 +1539,6 @@
     {
       "level": "warning",
       "code": "stale_document",
-      "path": "docs/planning/2026-05-15-handoff-cross-pc-pr2271-closure.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
       "path": "docs/planning/2026-05-15-phase-4d-game-database-migration-prep.md",
       "message": "Documento stale: revisione scaduta il 2026-09-18"
     },
@@ -1696,18 +1546,6 @@
       "level": "warning",
       "code": "stale_document",
       "path": "docs/planning/2026-05-15-phase-4d-scope-b-game-database-pr-template.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-05-15-session-closure-cumulative-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-18"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-05-20-parallel-cascade-multi-agent-handoff.md",
       "message": "Documento stale: revisione scaduta il 2026-09-18"
     },
     {
@@ -1732,12 +1570,6 @@
       "level": "warning",
       "code": "stale_document",
       "path": "docs/planning/2026-05-31-d4-producer-proposals.md",
-      "message": "Documento stale: revisione scaduta il 2026-08-29"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-05-31-parallel-sessions-sync-handoff.md",
       "message": "Documento stale: revisione scaduta il 2026-08-29"
     },
     {
@@ -4127,6 +3959,48 @@
       "code": "unregistered_document",
       "path": "docs/superpowers/specs/2026-07-04-ai-los-repositioning-design.md",
       "message": "Documento con frontmatter governato (doc_status) assente dal registry."
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-04-25-illuminator-orchestra-handoff.md",
+      "message": "citato da COMPACT_CONTEXT.md:1313, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-04-27-skiv-personal-sprint-handoff.md",
+      "message": "citato da tools/py/batch_calibrate_skiv_solo_pack.py:13, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-04-27-sprint-1-5-autonomous-handoff.md",
+      "message": "citato da BACKLOG.md:1341, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-05-07-cutover-handoff-alternative-qa.md",
+      "message": "citato da tools/ts/tests/playwright/phone/phase-flow-ws.spec.ts:794, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-05-07-phase-a-handoff-next-session.md",
+      "message": "citato da COMPACT_CONTEXT.md:464, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-05-09-fase1-2-handoff-next-session.md",
+      "message": "citato da COMPACT_CONTEXT.md:478, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-05-10-tkt-bond-hud-surface-frontend-handoff.md",
+      "message": "citato da apps/backend/services/combat/bondReactionTrigger.js:275, non esiste su disco"
     }
   ],
   "doc_pins": {
