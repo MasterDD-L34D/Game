@@ -120,7 +120,7 @@ Dalle sezioni CLAUDE.md "Sprint context" + "Backlog ticket aperti" emergono ques
 
 **Scope tools**: Read, Grep, Glob, Write.
 
-**Input**: `docs/core/*.md`, `docs/planning/2026-04-26-vision-gap-sprint-handoff.md`, `apps/backend/routes/*`, `apps/play/src/*`.
+**Input**: `docs/core/*.md`, `docs/archive/historical-snapshots/planning-handoffs/2026-04-26-vision-gap-sprint-handoff.md`, `apps/backend/routes/*`, `apps/play/src/*`.
 
 **Output**: `docs/planning/YYYY-MM-DD-vision-gap-status.md` con V1-V7 check table + residuo.
 

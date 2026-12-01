@@ -1479,7 +1479,7 @@ e vanno collegati alle fasi corrette.
 | Round loop                | `docs/combat/round-loop.md`, `apps/backend/services/roundOrchestrator.js`                                                                        |
 | Vertical slice v3.2       | `docs/reports/2026-04-27-vertical-slice-roadmap-v3.2.md`                                                                                         |
 | AI asymmetry              | `docs/design/2026-04-27-ai-war-asymmetric-rules.md`                                                                                              |
-| AI commit-window          | `docs/planning/2026-05-09-sera-k4-b-4task-handoff.md`                                                                                            |
+| AI commit-window          | `docs/archive/historical-snapshots/planning-handoffs/2026-05-09-sera-k4-b-4task-handoff.md`                                                                                            |
 | Campagna full-loop        | `docs/planning/2026-06-02-full-loop-fase2-handoff.md`                                                                                            |
 | Band metrics              | `docs/playtest/2026-06-02-full-loop-band-report.md`                                                                                              |
 | Nido                      | `docs/core/Mating-Reclutamento-Nido.md`                                                                                                          |

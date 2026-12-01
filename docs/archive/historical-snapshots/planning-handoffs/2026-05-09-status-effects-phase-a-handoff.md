@@ -83,7 +83,7 @@ AI test totale (infrastruttura ok): 220 pass, 10 fail (js-yaml/supertest mancant
 ## Resume trigger prossima sessione
 
 ```
-leggi docs/planning/2026-05-09-status-effects-phase-a-handoff.md
+leggi docs/archive/historical-snapshots/planning-handoffs/2026-05-09-status-effects-phase-a-handoff.md
 → PR #2138 + #2139 da mergere se CI verde
 → Gate 5 HUD surface: Godot v2 unit_info_panel.gd + log combat Phase A states
 → oppure Phase B stati: burning+chilled interaction design call con master-dd

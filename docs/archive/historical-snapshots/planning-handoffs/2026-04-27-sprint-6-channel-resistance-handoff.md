@@ -10,7 +10,7 @@ language: it
 review_cycle_days: 30
 tags: [handoff, sprint, balance, ancient-beast, tier-s, channel-resistance]
 related:
-  - docs/planning/2026-04-27-sprint-1-5-autonomous-handoff.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-1-5-autonomous-handoff.md
   - docs/balance/2026-04-27-numeric-reference-canonical.md
   - packs/evo_tactics_pack/data/balance/species_resistances.yaml
   - packs/evo_tactics_pack/data/balance/trait_mechanics.yaml

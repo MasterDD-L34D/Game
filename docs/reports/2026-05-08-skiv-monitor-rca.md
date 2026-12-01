@@ -16,7 +16,7 @@ tags: [rca, skiv, ci, github-actions, cosmetic-fail]
 
 # Skiv Monitor scheduled fail RCA
 
-Phase A Day 2/7 monitoring window 2026-05-08. Cosmetic CI fail noted handoff Day 1 ([docs/planning/2026-05-07-phase-a-handoff-next-session.md §"Phase A guard verified"](../planning/2026-05-07-phase-a-handoff-next-session.md)). RCA forensic + fix proposal master-dd action menu.
+Phase A Day 2/7 monitoring window 2026-05-08. Cosmetic CI fail noted handoff Day 1 ([docs/planning/2026-05-07-phase-a-handoff-next-session.md §"Phase A guard verified"](../archive/historical-snapshots/planning-handoffs/2026-05-07-phase-a-handoff-next-session.md)). RCA forensic + fix proposal master-dd action menu.
 
 ## 1. Symptom
 
@@ -166,7 +166,7 @@ gh pr list --repo MasterDD-L34D/Game --head auto/skiv-monitor-update --state ope
 - Monitor doc: [`docs/skiv/MONITOR.md`](../skiv/MONITOR.md)
 - Branch updated: [auto/skiv-monitor-update HEAD `44190549`](https://github.com/MasterDD-L34D/Game/tree/auto/skiv-monitor-update)
 - Last successful auto PR: [#1836](https://github.com/MasterDD-L34D/Game/pull/1836)
-- Handoff Phase A Day 1 note: [docs/planning/2026-05-07-phase-a-handoff-next-session.md §"Phase A guard verified"](../planning/2026-05-07-phase-a-handoff-next-session.md)
+- Handoff Phase A Day 1 note: [docs/planning/2026-05-07-phase-a-handoff-next-session.md §"Phase A guard verified"](../archive/historical-snapshots/planning-handoffs/2026-05-07-phase-a-handoff-next-session.md)
 
 ## 8. Status
 

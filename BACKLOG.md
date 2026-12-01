@@ -1338,7 +1338,7 @@ Da `docs/research/triangle-strategy-transfer-plan.md` — 10 meccaniche identifi
 **Pillars finali**: 5/6 🟢 def/c++/c+ + 1/6 🟢c (P5 unblock playtest live).
 **Test baseline**: 324 → 364 (+40 nuovi + 4 fixture restore + 0 regression).
 **Total PR shipped 2026-04-25 → 2026-04-27 notte**: **54** (+ 1 closed-superseded + 1 docs sync).
-**Handoff**: `docs/planning/2026-04-27-sprint-1-5-autonomous-handoff.md`.
+**Handoff**: `docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-1-5-autonomous-handoff.md`.
 
 ## Ref
 

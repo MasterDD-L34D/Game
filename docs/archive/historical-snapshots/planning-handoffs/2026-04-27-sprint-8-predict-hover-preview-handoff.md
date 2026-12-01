@@ -37,11 +37,11 @@ Pivot: **Sprint 8 → predict_combat hover preview** (era pianificato come Sprin
 
 | Layer      | File                                                                                             | Cambio                                                                                                                                                                                                       |
 | ---------- | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Module     | [`apps/play/src/predictPreviewOverlay.js`](../../apps/play/src/predictPreviewOverlay.js) NEW     | `colorBandForHit(hitPct)` + `formatPredictionRow(prediction, opts)` (pure) + `getPrediction(sid, actorId, targetId, fetcher)` (async cached) + `clearPredictionCache()` + `_cacheSize()`                     |
-| API client | [`apps/play/src/api.js`](../../apps/play/src/api.js)                                             | `api.predict(sid, actorId, targetId)` POST helper                                                                                                                                                            |
-| Wire       | [`apps/play/src/main.js`](../../apps/play/src/main.js)                                           | Import + chiamata in mousemove handler post `tooltipEl.innerHTML = buildUnitTooltip(unit)`. Gate: state.sid + selected è player vivo + hovered unit è enemy vivo. `clearPredictionCache()` su nuova sessione |
-| CSS        | [`apps/play/src/style.css`](../../apps/play/src/style.css)                                       | `.unit-tooltip .tt-predict` rules con varianti band high/medium/low/unknown/error                                                                                                                            |
-| Tests      | [`tests/play/predictPreviewOverlay.test.js`](../../tests/play/predictPreviewOverlay.test.js) NEW | 22 unit test (3 describe blocks: colorBandForHit + formatPredictionRow + getPrediction async memoization)                                                                                                    |
+| Module     | [`apps/play/src/predictPreviewOverlay.js`](../../../../apps/play/src/predictPreviewOverlay.js) NEW     | `colorBandForHit(hitPct)` + `formatPredictionRow(prediction, opts)` (pure) + `getPrediction(sid, actorId, targetId, fetcher)` (async cached) + `clearPredictionCache()` + `_cacheSize()`                     |
+| API client | [`apps/play/src/api.js`](../../../../apps/play/src/api.js)                                             | `api.predict(sid, actorId, targetId)` POST helper                                                                                                                                                            |
+| Wire       | [`apps/play/src/main.js`](../../../../apps/play/src/main.js)                                           | Import + chiamata in mousemove handler post `tooltipEl.innerHTML = buildUnitTooltip(unit)`. Gate: state.sid + selected è player vivo + hovered unit è enemy vivo. `clearPredictionCache()` su nuova sessione |
+| CSS        | [`apps/play/src/style.css`](../../../../apps/play/src/style.css)                                       | `.unit-tooltip .tt-predict` rules con varianti band high/medium/low/unknown/error                                                                                                                            |
+| Tests      | [`tests/play/predictPreviewOverlay.test.js`](../../../../tests/play/predictPreviewOverlay.test.js) NEW | 22 unit test (3 describe blocks: colorBandForHit + formatPredictionRow + getPrediction async memoization)                                                                                                    |
 
 ## Architettura
 
@@ -149,7 +149,7 @@ apps/play/src/main.js                                                 (+ import 
 apps/play/src/style.css                                               (+ .tt-predict rules)
 tests/play/predictPreviewOverlay.test.js                              (NEW — 22 test)
 docs/reports/2026-04-27-stato-arte-completo-vertical-slice.md         (§C.2 3/8 chiusi marker)
-docs/planning/2026-04-27-sprint-8-predict-hover-preview-handoff.md    (this doc)
+docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-8-predict-hover-preview-handoff.md    (this doc)
 CLAUDE.md                                                             (Sprint 8 section pre-pended)
 COMPACT_CONTEXT.md                                                    (v12 bump)
 BACKLOG.md                                                            (closure entry)

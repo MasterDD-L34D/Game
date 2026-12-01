@@ -144,4 +144,4 @@ Full Vue 3 editor view shipped. `TraitEditorView.vue` stub replaced with composi
 
 - `apps/trait-editor/src/views/TraitEditorView.vue` — full rebuild (~760 LOC, replaces stub)
 - `apps/trait-editor/src/views/__tests__/TraitEditorView.spec.ts` — new spec, 7 test
-- `docs/planning/2026-05-11-tkt-c1-partial-handoff.md` — closure note (this file)
+- `docs/archive/historical-snapshots/planning-handoffs/2026-05-11-tkt-c1-partial-handoff.md` — closure note (this file)

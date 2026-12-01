@@ -16,7 +16,7 @@ workstream: backend
 related:
   - docs/reports/2026-04-27-stato-arte-completo-vertical-slice.md
   - docs/reports/PILLAR-LIVE-STATUS.md
-  - docs/planning/2026-04-28-sprint-12-mating-lifecycle-handoff.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-04-28-sprint-12-mating-lifecycle-handoff.md
 ---
 
 # Sprint 13 — Status engine wave A — passive ancestor producer wire
@@ -36,7 +36,7 @@ Sprint 13 chiude la asymmetria producer/consumer wirando il producer + frontend 
 
 ### Backend producer
 
-**NEW** [`apps/backend/services/combat/passiveStatusApplier.js`](../../apps/backend/services/combat/passiveStatusApplier.js) (~145 LOC, pure):
+**NEW** [`apps/backend/services/combat/passiveStatusApplier.js`](../../../../apps/backend/services/combat/passiveStatusApplier.js) (~145 LOC, pure):
 
 - `applyPassiveAncestors(unit, registry)` — scan `unit.traits`, per ogni passive apply_status entry con Wave A status, set `unit.status[stato] = effect.turns || 99` (default permanent vs decay loop).
 - `applyPassiveAncestorsToRoster(units, registry)` — itera roster.
@@ -48,13 +48,13 @@ Sprint 13 chiude la asymmetria producer/consumer wirando il producer + frontend 
 
 ### Wire backend
 
-[`apps/backend/routes/session.js`](../../apps/backend/routes/session.js) `/start`:
+[`apps/backend/routes/session.js`](../../../../apps/backend/routes/session.js) `/start`:
 
 - Insert dopo lineage inheritance + prima session commit
 - `applyPassiveAncestorsToRoster(units, traitRegistry)` — initial wave applies to all units at session start
 - Best-effort try/catch (non blocca /start)
 
-[`apps/backend/routes/sessionRoundBridge.js`](../../apps/backend/routes/sessionRoundBridge.js) `applyEndOfRoundSideEffects`:
+[`apps/backend/routes/sessionRoundBridge.js`](../../../../apps/backend/routes/sessionRoundBridge.js) `applyEndOfRoundSideEffects`:
 
 - Insert dopo bleeding, prima HP regen ticks
 - Re-apply `applyPassiveAncestorsToRoster` su roster — refresh wave per traits gained mid-encounter (mating offspring/recruit/evolve)
@@ -63,7 +63,7 @@ Sprint 13 chiude la asymmetria producer/consumer wirando il producer + frontend 
 
 ### Frontend visibility
 
-[`apps/play/src/render.js`](../../apps/play/src/render.js) `STATUS_ICONS` registry esteso con 7 nuove entry. `drawStatusIcons` esistente auto-itera l'oggetto, picks up the new entries automatically:
+[`apps/play/src/render.js`](../../../../apps/play/src/render.js) `STATUS_ICONS` registry esteso con 7 nuove entry. `drawStatusIcons` esistente auto-itera l'oggetto, picks up the new entries automatically:
 
 | Status         | Glyph | Bg color |  Shape  | Semantica                  |
 | -------------- | :---: | :------: | :-----: | -------------------------- |

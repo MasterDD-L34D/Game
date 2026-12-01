@@ -14,7 +14,7 @@ related:
   - docs/planning/2026-05-06-sprint-m6-godot-chip-spec.md
   - docs/planning/2026-05-06-sprint-n-combo-upgrade-plan.md
   - docs/reports/2026-05-06-multi-system-audit-master.md
-  - docs/planning/2026-05-06-sessione-closure-handoff.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-05-06-sessione-closure-handoff.md
 ---
 
 # Handoff sessione 2026-05-06 parte 2 — closure netta
@@ -33,7 +33,7 @@ ACCEPTED — 2026-05-06 sera. Mega-PR #2071 shipped main `35c0e266`.
 
 ## Resume trigger phrase canonical (next session)
 
-> _"leggi `COMPACT_CONTEXT.md` v25 + `docs/planning/2026-05-06-sessione-2-closure-handoff.md`. Spawn Sprint M.6 Phase B Godot chip OR procedi W4 form_pulse_submit drain autonomous OR coordina playtest BASE userland."_
+> _"leggi `COMPACT_CONTEXT.md` v25 + `docs/archive/historical-snapshots/planning-handoffs/2026-05-06-sessione-2-closure-handoff.md`. Spawn Sprint M.6 Phase B Godot chip OR procedi W4 form_pulse_submit drain autonomous OR coordina playtest BASE userland."_
 
 ## PR shipped main (1 mega-PR cumulative 8 commit)
 

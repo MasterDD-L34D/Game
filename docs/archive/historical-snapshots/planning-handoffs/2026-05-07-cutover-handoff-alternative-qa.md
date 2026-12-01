@@ -144,7 +144,7 @@ bash hack → cmd → tunnel → cloudflared → Express :3334 → 2 phone real
 
 ## Trigger phrase canonical next session (any PC)
 
-> _"leggi docs/planning/2026-05-07-cutover-handoff-alternative-qa.md, spawn agent Playwright multi-tab smoke prototype"_
+> _"leggi docs/archive/historical-snapshots/planning-handoffs/2026-05-07-cutover-handoff-alternative-qa.md, spawn agent Playwright multi-tab smoke prototype"_
 
 OR
 

@@ -5,7 +5,7 @@ type: session-handoff
 sprint: v44.4 -> v44.5
 pillar: [P6]
 status: complete
-supersedes: docs/planning/2026-05-21-session-handoff.md
+supersedes: docs/archive/historical-snapshots/planning-handoffs/2026-05-21-session-handoff.md
 last_verified: 2026-05-21
 ---
 

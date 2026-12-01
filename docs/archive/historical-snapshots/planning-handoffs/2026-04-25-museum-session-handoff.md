@@ -47,7 +47,7 @@ abf6659c feat(museum): first excavate session — 4 domains, 28 artifact, 6 card
 
 ### 1. Agent `repo-archaeologist` (~520 LOC post-refinement)
 
-[`.claude/agents/repo-archaeologist.md`](../../.claude/agents/repo-archaeologist.md)
+[`.claude/agents/repo-archaeologist.md`](../../../../.claude/agents/repo-archaeologist.md)
 
 - **Pattern**: gravedigger / archeologo + curator MBTI dual mode (INTJ excavate → ISTJ curate)
 - **2 modi**: `--mode excavate` (dig domain → inventory) + `--mode curate` (formalize → Dublin Core card)
@@ -59,8 +59,8 @@ abf6659c feat(museum): first excavate session — 4 domains, 28 artifact, 6 card
 
 | File                               | Scope                                                    |
 | ---------------------------------- | -------------------------------------------------------- |
-| [`MUSEUM.md`](../museum/MUSEUM.md) | Index codex pattern, 11 card listed, 8/8 domain coverage |
-| [`README.md`](../museum/README.md) | Guida d'uso per altri agent                              |
+| [`MUSEUM.md`](../../../museum/MUSEUM.md) | Index codex pattern, 11 card listed, 8/8 domain coverage |
+| [`README.md`](../../../museum/README.md) | Guida d'uso per altri agent                              |
 | `cards/*.md`                       | 11 card Dublin-Core (5 score 5/5 + 6 score 4/5)          |
 | `excavations/*.md`                 | 8 inventory (~78 artifact identificati)                  |
 | `galleries/*.md`                   | 1 gallery (enneagramma — 3 card aggregate)               |
@@ -69,20 +69,20 @@ abf6659c feat(museum): first excavate session — 4 domains, 28 artifact, 6 card
 
 **Score 5/5** (5):
 
-- M-001 [Sentience Traits T1-T6](../museum/cards/cognitive_traits-sentience-tiers-v1.md)
-- M-002 [Enneagramma Mechanics Registry](../museum/cards/enneagramma-mechanics-registry.md)
-- M-003 [Enneagramma Dataset 9 tipi](../museum/cards/enneagramma-dataset-9-types.md)
-- M-007 [Mating Engine D1+D2 Orphan](../museum/cards/mating_nido-engine-orphan.md) ⚠️ OD-001 correction
-- M-009 [Triangle Strategy MBTI Transfer](../museum/cards/personality-triangle-strategy-transfer.md)
+- M-001 [Sentience Traits T1-T6](../../../museum/cards/cognitive_traits-sentience-tiers-v1.md)
+- M-002 [Enneagramma Mechanics Registry](../../../museum/cards/enneagramma-mechanics-registry.md)
+- M-003 [Enneagramma Dataset 9 tipi](../../../museum/cards/enneagramma-dataset-9-types.md)
+- M-007 [Mating Engine D1+D2 Orphan](../../../museum/cards/mating_nido-engine-orphan.md) ⚠️ OD-001 correction
+- M-009 [Triangle Strategy MBTI Transfer](../../../museum/cards/personality-triangle-strategy-transfer.md)
 
 **Score 4/5** (6):
 
-- M-004 [Ancestors Neurons Dump CSV](../museum/cards/ancestors-neurons-dump-csv.md)
-- M-005 [Magnetic Rift Resonance](../museum/cards/old_mechanics-magnetic-rift-resonance.md)
-- M-006 [enneaEffects.js Orphan](../museum/cards/enneagramma-enneaeffects-orphan.md)
-- M-008 [Nido Itinerante D-Canvas](../museum/cards/mating_nido-canvas-nido-itinerante.md)
-- M-010 [MBTI Gates Ghost](../museum/cards/personality-mbti-gates-ghost.md)
-- M-011 [BiomeMemory + Trait Cost](../museum/cards/architecture-biome-memory-trait-cost.md)
+- M-004 [Ancestors Neurons Dump CSV](../../../museum/cards/ancestors-neurons-dump-csv.md)
+- M-005 [Magnetic Rift Resonance](../../../museum/cards/old_mechanics-magnetic-rift-resonance.md)
+- M-006 [enneaEffects.js Orphan](../../../museum/cards/enneagramma-enneaeffects-orphan.md)
+- M-008 [Nido Itinerante D-Canvas](../../../museum/cards/mating_nido-canvas-nido-itinerante.md)
+- M-010 [MBTI Gates Ghost](../../../museum/cards/personality-mbti-gates-ghost.md)
+- M-011 [BiomeMemory + Trait Cost](../../../museum/cards/architecture-biome-memory-trait-cost.md)
 
 ### 4. CLAUDE.md additions
 
@@ -93,7 +93,7 @@ abf6659c feat(museum): first excavate session — 4 domains, 28 artifact, 6 card
 
 ### 5. /verify-done skill (NEW)
 
-[`.claude/skills/verify-done.md`](../../.claude/skills/verify-done.md)
+[`.claude/skills/verify-done.md`](../../../../.claude/skills/verify-done.md)
 
 - 6-step flow: Diff sanity → Tests applicable → Lint/format → Governance → Smoke probe → Verdict
 - Skip rules per cosmetic edits / doc piccoli / read-only
@@ -192,13 +192,13 @@ Pattern targeting 25 buggy_code friction:
 ## Files key per next session
 
 - [PR #1796](https://github.com/MasterDD-L34D/Game/pull/1796) — pending merge userland
-- [docs/museum/MUSEUM.md](../museum/MUSEUM.md) — index 11 card + stats
-- [docs/qa/2026-04-25-museum-validation.md](../qa/2026-04-25-museum-validation.md) — cross-agent validation report
-- [docs/qa/2026-04-25-repo-archaeologist-smoke.md](../qa/2026-04-25-repo-archaeologist-smoke.md) — Gate 2 smoke verdict
-- [OPEN_DECISIONS.md](../../OPEN_DECISIONS.md) — 5 OD risolte + OD-001 correction + OD-013 proposed
-- [BACKLOG.md](../../BACKLOG.md) — 8 ticket aperti (5 museum + 3 P4 Triangle)
-- [.claude/agents/repo-archaeologist.md](../../.claude/agents/repo-archaeologist.md) — refined agent
-- [.claude/skills/verify-done.md](../../.claude/skills/verify-done.md) — anti-rescue skill
+- [docs/museum/MUSEUM.md](../../../museum/MUSEUM.md) — index 11 card + stats
+- [docs/qa/2026-04-25-museum-validation.md](../../../qa/2026-04-25-museum-validation.md) — cross-agent validation report
+- [docs/qa/2026-04-25-repo-archaeologist-smoke.md](../../../qa/2026-04-25-repo-archaeologist-smoke.md) — Gate 2 smoke verdict
+- [OPEN_DECISIONS.md](../../../../OPEN_DECISIONS.md) — 5 OD risolte + OD-001 correction + OD-013 proposed
+- [BACKLOG.md](../../../../BACKLOG.md) — 8 ticket aperti (5 museum + 3 P4 Triangle)
+- [.claude/agents/repo-archaeologist.md](../../../../.claude/agents/repo-archaeologist.md) — refined agent
+- [.claude/skills/verify-done.md](../../../../.claude/skills/verify-done.md) — anti-rescue skill
 
 ## Skiv corner
 

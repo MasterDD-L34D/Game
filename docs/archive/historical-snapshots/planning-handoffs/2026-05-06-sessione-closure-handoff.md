@@ -12,7 +12,7 @@ related:
   - BACKLOG.md
   - docs/adr/ADR-2026-05-06-drop-hermeticormus-sprint-l.md
   - docs/planning/2026-04-29-master-execution-plan-v3.md
-  - docs/planning/2026-05-06-sessione-2-closure-handoff.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-05-06-sessione-2-closure-handoff.md
   - docs/reports/2026-05-06-governance-drift-audit-wave-2.md
 ---
 
@@ -28,7 +28,7 @@ ACCEPTED — 2026-05-06 notte. Aggiornato post Wave 6 (20 PR cumulative shipped)
 
 ## Resume trigger phrase canonical (next session — Wave 7+)
 
-> _"leggi `COMPACT_CONTEXT.md` v26 + `docs/planning/2026-05-06-sessione-closure-handoff.md` (Wave 1-6 cumulative). Spawn Sprint Q ETL prep OR caller wire integration scan combat services Godot OR final 4 governance residue OR Sprint M.6 Phase B playtest userland."_
+> _"leggi `COMPACT_CONTEXT.md` v26 + `docs/archive/historical-snapshots/planning-handoffs/2026-05-06-sessione-closure-handoff.md` (Wave 1-6 cumulative). Spawn Sprint Q ETL prep OR caller wire integration scan combat services Godot OR final 4 governance residue OR Sprint M.6 Phase B playtest userland."_
 
 ## PR shipped main — Wave 1-6 cumulative (20 PR + 8 Godot v2 = 28 totale)
 
@@ -248,7 +248,7 @@ Bulk path-prefix categorize 249 entries (`doc_status: historical_ref` + extend c
 **Plans**:
 
 - `docs/planning/2026-04-29-master-execution-plan-v3.md` (Sprint S deprecation row)
-- `docs/planning/2026-05-06-sessione-closure-handoff.md` (this file, NEW)
+- `docs/archive/historical-snapshots/planning-handoffs/2026-05-06-sessione-closure-handoff.md` (this file, NEW)
 - `docs/planning/2026-04-28-godot-migration-strategy.md` (path drift fix)
 
 **Reports**:

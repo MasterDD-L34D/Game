@@ -40,10 +40,10 @@ Implementazione **frontend-only**: backend già emette `trait_effects[]` in even
 
 | Layer  | File                                                                                                                                               | Cambio                                                                                                                                                                |
 | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Module | [`apps/play/src/skillCheckPopup.js`](../../apps/play/src/skillCheckPopup.js) NEW                                                                   | `formatTraitLabel(traitId)` + `buildSkillCheckPayload(traitEffects, opts)` (pure transform) + `renderSkillCheckPopups(event, actor, pushPopupFn, opts)` (side effect) |
-| Wire   | [`apps/play/src/main.js`](../../apps/play/src/main.js)                                                                                             | Import + chiamata in `processNewEvents` post `handleDamageEvent`. Trigger condizionato a `Array.isArray(ev.trait_effects) && ev.trait_effects.length > 0`             |
-| Tests  | [`tests/play/skillCheckPopup.test.js`](../../tests/play/skillCheckPopup.test.js) NEW                                                               | 22 unit test (3 describe blocks: formatTraitLabel + buildSkillCheckPayload + renderSkillCheckPopups con pushPopup spy)                                                |
-| Ticket | [`data/core/tickets/merged/TKT-NARRATIVE-DISCO-SKILL-CHECK-POPUP.json`](../../data/core/tickets/merged/TKT-NARRATIVE-DISCO-SKILL-CHECK-POPUP.json) | Renamed da `proposed/` + `status: merged` + `merged_at: 2026-04-27` + summary aggiornata                                                                              |
+| Module | [`apps/play/src/skillCheckPopup.js`](../../../../apps/play/src/skillCheckPopup.js) NEW                                                                   | `formatTraitLabel(traitId)` + `buildSkillCheckPayload(traitEffects, opts)` (pure transform) + `renderSkillCheckPopups(event, actor, pushPopupFn, opts)` (side effect) |
+| Wire   | [`apps/play/src/main.js`](../../../../apps/play/src/main.js)                                                                                             | Import + chiamata in `processNewEvents` post `handleDamageEvent`. Trigger condizionato a `Array.isArray(ev.trait_effects) && ev.trait_effects.length > 0`             |
+| Tests  | [`tests/play/skillCheckPopup.test.js`](../../../../tests/play/skillCheckPopup.test.js) NEW                                                               | 22 unit test (3 describe blocks: formatTraitLabel + buildSkillCheckPayload + renderSkillCheckPopups con pushPopup spy)                                                |
+| Ticket | [`data/core/tickets/merged/TKT-NARRATIVE-DISCO-SKILL-CHECK-POPUP.json`](../../../../data/core/tickets/merged/TKT-NARRATIVE-DISCO-SKILL-CHECK-POPUP.json) | Renamed da `proposed/` + `status: merged` + `merged_at: 2026-04-27` + summary aggiornata                                                                              |
 
 ## Architettura
 
@@ -138,7 +138,7 @@ tests/play/skillCheckPopup.test.js                            (NEW — 22 test)
 data/core/tickets/proposed/TKT-NARRATIVE-DISCO-SKILL-CHECK-POPUP.json
   → data/core/tickets/merged/TKT-NARRATIVE-DISCO-SKILL-CHECK-POPUP.json   (renamed + status:merged)
 docs/reports/2026-04-27-stato-arte-completo-vertical-slice.md (§B.1.8 4/4 BUNDLE COMPLETO + flow diagram)
-docs/planning/2026-04-27-sprint-7-skill-check-popup-handoff.md (this doc)
+docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-7-skill-check-popup-handoff.md (this doc)
 CLAUDE.md                                                     (Sprint 7 section pre-pended)
 COMPACT_CONTEXT.md                                            (v11 bump)
 BACKLOG.md                                                    (closure entry)

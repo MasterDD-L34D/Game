@@ -8,7 +8,7 @@ source_of_truth: false
 language: it
 review_cycle_days: 14
 related:
-  - docs/planning/2026-05-07-phase-a-handoff-next-session.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-05-07-phase-a-handoff-next-session.md
   - docs/planning/2026-04-29-sprint-n7-failure-model-parity-spec.md
   - docs/adr/ADR-2026-04-28-deep-research-actions.md
 tags: [sprint-q, lineage-merge, etl, gap-12, design-doc, scoping]
@@ -165,7 +165,7 @@ Sprint Q+ blocks:
 - Engine canonical: `Game-Godot-v2/scripts/session/mating_trigger.gd` (164 LOC LIVE)
 - Cross-stack: `apps/backend/services/campaign/ambitionService.js` lines 161-225 (evaluateChoiceRitual LIVE)
 - Cross-stack: `apps/backend/services/generation/lineagePropagator.js` (`propagateLineage` LIVE, line 10 deferred-caller TODO)
-- Handoff parent: [`docs/planning/2026-05-07-phase-a-handoff-next-session.md`](2026-05-07-phase-a-handoff-next-session.md) §"Day 2/7 tarda sera"
+- Handoff parent: [`docs/archive/historical-snapshots/planning-handoffs/2026-05-07-phase-a-handoff-next-session.md`](../archive/historical-snapshots/planning-handoffs/2026-05-07-phase-a-handoff-next-session.md) §"Day 2/7 tarda sera"
 
 ## Appendice A — Mutation list proposed (6 canonical)
 

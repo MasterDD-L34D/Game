@@ -20,7 +20,7 @@ Apri Claude Code su altro PC nel repo Game, prompt:
 ```
 Riprendo lavoro post-session 2026-05-15 cumulative closure.
 Leggi in ordine:
-  1. docs/planning/2026-05-15-session-closure-cumulative-handoff.md (this doc)
+  1. docs/archive/historical-snapshots/planning-handoffs/2026-05-15-session-closure-cumulative-handoff.md (this doc)
   2. docs/adr/ADR-2026-05-15-species-catalog-schema-fork-resolution.md
   3. docs/museum/cards/phase-3-path-d-hybrid-pattern-abc.md
   4. tools/scripts/phase-4d-scope-b/README.md (master-dd execution package)
@@ -97,7 +97,7 @@ D.6 symbiosis (18 polish):
 
 ## Phase 4d Scope B execution (next session canonical entry point)
 
-Bundle: `tools/scripts/phase-4d-scope-b/` ([README.md](../../tools/scripts/phase-4d-scope-b/README.md))
+Bundle: `tools/scripts/phase-4d-scope-b/` ([README.md](../../../../tools/scripts/phase-4d-scope-b/README.md))
 
 ```bash
 # Single-PC con entrambi i repo (Game/ + Game-Database/):
@@ -158,7 +158,7 @@ gh pr create --title "$(head -1 ...)" --body "$(cat .../pr-body.md)"
 - Museum methodology card: `docs/museum/cards/phase-3-path-d-hybrid-pattern-abc.md` (M-2026-05-15-001 score 5/5)
 - Phase 4d Scope B bundle: `tools/scripts/phase-4d-scope-b/`
 - Phase 4d Scope B template doc: `docs/planning/2026-05-15-phase-4d-scope-b-game-database-pr-template.md`
-- Previous handoff: `docs/planning/2026-05-15-handoff-cross-pc-pr2271-closure.md`
+- Previous handoff: `docs/archive/historical-snapshots/planning-handoffs/2026-05-15-handoff-cross-pc-pr2271-closure.md`
 - Polish batch report: `docs/playtest/2026-05-15-d5-d6-polish-collaborative-batch.md`
 - v2 fine-grained review report: `docs/playtest/2026-05-15-d5-d6-fine-grained-review-v2.md`
 - Voice canonical Skiv: `docs/skiv/CANONICAL.md`

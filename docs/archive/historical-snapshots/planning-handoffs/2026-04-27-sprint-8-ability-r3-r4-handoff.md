@@ -10,7 +10,7 @@ language: it
 review_cycle_days: 30
 tags: [handoff, sprint, jobs, ancient-beast, tier-s, ability-progression]
 related:
-  - docs/planning/2026-04-27-sprint-7-beast-bond-handoff.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-7-beast-bond-handoff.md
   - docs/adr/ADR-2026-04-27-ability-r3-r4-tier.md
   - docs/balance/2026-04-27-numeric-reference-canonical.md
   - data/core/jobs.yaml

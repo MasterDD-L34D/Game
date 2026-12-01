@@ -168,7 +168,7 @@ Master-dd action: solo Phase B trigger 2/3 (Option α | β) post-7gg-grace-end.
 - ADR canonical: [`docs/adr/ADR-2026-05-05-cutover-godot-v2-fase-3-formal.md`](../adr/ADR-2026-05-05-cutover-godot-v2-fase-3-formal.md) §5 trigger Phase B
 - Workflow doc: [`docs/playtest/AGENT_DRIVEN_WORKFLOW.md`](AGENT_DRIVEN_WORKFLOW.md) §Pattern B + §Mobile residue
 - Master-dd 10min checklist: [`docs/playtest/2026-05-07-master-dd-validation-10min-checklist.md`](2026-05-07-master-dd-validation-10min-checklist.md)
-- Handoff: [`docs/planning/2026-05-07-phase-a-handoff-next-session.md`](../planning/2026-05-07-phase-a-handoff-next-session.md)
+- Handoff: [`docs/planning/2026-05-07-phase-a-handoff-next-session.md`](../archive/historical-snapshots/planning-handoffs/2026-05-07-phase-a-handoff-next-session.md)
 - Iter3 baseline shipped: [PR #2099](https://github.com/MasterDD-L34D/Game/pull/2099) `196f606`
 
 ## 9. Status

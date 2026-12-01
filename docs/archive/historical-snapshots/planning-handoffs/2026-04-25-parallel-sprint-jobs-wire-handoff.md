@@ -108,7 +108,7 @@ review_cycle_days: 14
 - Main thread orchestrate "patch apply" sequentially after each merge
 - O: split target file per famiglia (es. `data/core/traits/active_effects/sensori.yaml`) — schema YAML loader può supportare directory walk
 
-Detailed report: [`docs/process/sprint-2026-04-25-parallel-validation.md`](../process/sprint-2026-04-25-parallel-validation.md).
+Detailed report: [`docs/process/sprint-2026-04-25-parallel-validation.md`](../../../process/sprint-2026-04-25-parallel-validation.md).
 
 ## Why STEP 3 + STEP 4 deferred
 
@@ -184,7 +184,7 @@ python3 -c "import yaml; y=yaml.safe_load(open('data/core/traits/active_effects.
 - `.claude/commands/parallel-sprint.md` (skill source PR #1788)
 - `.claude/commands/verify-delegation.md` (critic checklist, used by main-thread fallback)
 - `docs/process/sprint-2026-04-25-parallel-validation.md` (detailed validation report)
-- `docs/planning/2026-04-25-content-sprint-handoff.md` (predecessor sprint baseline)
+- `docs/archive/historical-snapshots/planning-handoffs/2026-04-25-content-sprint-handoff.md` (predecessor sprint baseline)
 - `docs/planning/2026-04-25-status-effects-roadmap.md` (STEP 3 design reference)
 - `CLAUDE.md` §🔁 §🌳 §🔤 §📤 §📡 §🪨 (post-/insights ops sections)
 

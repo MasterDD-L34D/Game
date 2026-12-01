@@ -14,12 +14,12 @@ tags:
 workstream: ops-qa
 related:
   - docs/reports/2026-04-27-stato-arte-completo-vertical-slice.md
-  - docs/planning/2026-04-27-sprint-6-thought-cabinet-handoff.md
-  - docs/planning/2026-04-27-sprint-7-skill-check-popup-handoff.md
-  - docs/planning/2026-04-27-sprint-8-predict-hover-preview-handoff.md
-  - docs/planning/2026-04-27-sprint-9-objective-hud-handoff.md
-  - docs/planning/2026-04-27-sprint-10-qbn-debrief-handoff.md
-  - docs/planning/2026-04-27-sprint-11-biome-chip-handoff.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-6-thought-cabinet-handoff.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-7-skill-check-popup-handoff.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-8-predict-hover-preview-handoff.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-9-objective-hud-handoff.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-10-qbn-debrief-handoff.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-11-biome-chip-handoff.md
 ---
 
 # Next session handoff — Surface-DEAD sweep 6/8
@@ -52,7 +52,7 @@ related:
 - **Frontend**: `thoughtsPanel.js` Assign/Forget buttons + progress bar + 8-slot grid
 - **Tests**: 76/76 thoughts (engine 59 + routes 17), AI 353/353 baseline
 - **Adoption check scheduled**: routine `trig_01JJsMTpGWaEsBfhE51YFNMx` fires 2026-05-11 09:00 Europe/Rome
-- **Handoff**: [`docs/planning/2026-04-27-sprint-6-thought-cabinet-handoff.md`](2026-04-27-sprint-6-thought-cabinet-handoff.md)
+- **Handoff**: [`docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-6-thought-cabinet-handoff.md`](2026-04-27-sprint-6-thought-cabinet-handoff.md)
 
 ### Sprint 7 — Disco skill check passive→active popup (P4)
 
@@ -62,7 +62,7 @@ related:
 - **Wire**: `main.js processNewEvents` post damage popup. Filtra `triggered=true` + dedupe + format Disco-style `[NOME TRAIT]` con stagger 220ms + y-offset crescente
 - **Tests**: 22/22, AI 363/363
 - **Pillar P4 saturator**: Disco Elysium Tier S bundle 4/4 chiuso (#1+#2+#3+#4)
-- **Handoff**: [`docs/planning/2026-04-27-sprint-7-skill-check-popup-handoff.md`](2026-04-27-sprint-7-skill-check-popup-handoff.md)
+- **Handoff**: [`docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-7-skill-check-popup-handoff.md`](2026-04-27-sprint-7-skill-check-popup-handoff.md)
 
 ### Sprint 8 — predict_combat hover preview (P1)
 
@@ -73,7 +73,7 @@ related:
 - **Surface live**: `⚔ HIT% · ~DMG · CRIT%` band high green / medium amber / low red + elevation hint
 - **Tests**: 22/22, AI 363/363, smoke E2E `⚔ 60% hit · ~1.4 dmg · 5% crit` band medium su `e_nomad_1` hover
 - **Pillar P1**: 🟢 → **🟢++**
-- **Handoff**: [`docs/planning/2026-04-27-sprint-8-predict-hover-preview-handoff.md`](2026-04-27-sprint-8-predict-hover-preview-handoff.md)
+- **Handoff**: [`docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-8-predict-hover-preview-handoff.md`](2026-04-27-sprint-8-predict-hover-preview-handoff.md)
 
 ### Sprint 9 — Objective HUD top-bar (P5)
 
@@ -85,7 +85,7 @@ related:
 - **Surface live**: `⚔ Elimina i nemici · Sistema vivi: 2 · PG: 2` band active accent
 - **Tests**: 29/29, AI 363/363
 - **Pillar P5**: 🟡 → **🟡++**
-- **Handoff**: [`docs/planning/2026-04-27-sprint-9-objective-hud-handoff.md`](2026-04-27-sprint-9-objective-hud-handoff.md)
+- **Handoff**: [`docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-9-objective-hud-handoff.md`](2026-04-27-sprint-9-objective-hud-handoff.md)
 
 ### Sprint 10 — QBN narrative debrief beats (P4)
 
@@ -98,7 +98,7 @@ related:
 - **Surface live**: debrief panel sezione `📖 Cronaca diegetica` con narrative event card
 - **Tests**: 15/15, AI 363/363
 - **Pillar P4**: 🟢 def → **🟢++** (cronaca diegetica visibile post-encounter)
-- **Handoff**: [`docs/planning/2026-04-27-sprint-10-qbn-debrief-handoff.md`](2026-04-27-sprint-10-qbn-debrief-handoff.md)
+- **Handoff**: [`docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-10-qbn-debrief-handoff.md`](2026-04-27-sprint-10-qbn-debrief-handoff.md)
 
 ### Sprint 11 — Biome chip HUD (P5)
 
@@ -111,7 +111,7 @@ related:
 - **Surface live**: `🌾 Savana` chip pill con tooltip "Biome: savana — vedi Codex per dettagli"
 - **Tests**: 17/17, AI 363/363
 - **Pillar P5**: 🟡++ consolidato (player vede ambient context)
-- **Handoff**: [`docs/planning/2026-04-27-sprint-11-biome-chip-handoff.md`](2026-04-27-sprint-11-biome-chip-handoff.md)
+- **Handoff**: [`docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-11-biome-chip-handoff.md`](2026-04-27-sprint-11-biome-chip-handoff.md)
 
 ---
 

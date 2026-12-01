@@ -11,7 +11,7 @@ review_cycle_days: 30
 tags: [handoff, sprint, autonomous, tier-s, ancientbeast, reaction, trait, P1]
 related:
   - docs/research/2026-04-26-tier-s-extraction-matrix.md
-  - docs/planning/2026-04-27-sprint-1-5-autonomous-handoff.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-1-5-autonomous-handoff.md
   - docs/reports/2026-04-27-stato-arte-completo-vertical-slice.md
   - CLAUDE.md
 ---
@@ -21,7 +21,7 @@ related:
 ## §1 Why
 
 AncientBeast (FreezingMoon) Tier S #6 residuo. Reference matrix
-[`docs/research/2026-04-26-tier-s-extraction-matrix.md`](../research/2026-04-26-tier-s-extraction-matrix.md) §6
+[`docs/research/2026-04-26-tier-s-extraction-matrix.md`](../../../research/2026-04-26-tier-s-extraction-matrix.md) §6
 line 230. Pattern in target: "quando una bestia adiacente attacca, il portatore
 del trait riceve un bonus". In Evo-Tactics il pattern adjacency esisteva già
 ma globale e player-only (`squadCombo` focus_fire +1 dmg sul 2°/3° attacco
@@ -101,7 +101,7 @@ Zero regression. Format check verde.
 - `tests/api/beastBondInPerformAttack.test.js` — NEW (3 test)
 - `CLAUDE.md` — sprint context bump
 - `docs/reports/2026-04-27-stato-arte-completo-vertical-slice.md` — §B.1.5 + §C.1 marking 🟢
-- `docs/planning/2026-04-27-sprint-6-beast-bond-handoff.md` — NEW (questo doc)
+- `docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-6-beast-bond-handoff.md` — NEW (questo doc)
 
 ## §5 Pattern applicato (per riuso futuro)
 

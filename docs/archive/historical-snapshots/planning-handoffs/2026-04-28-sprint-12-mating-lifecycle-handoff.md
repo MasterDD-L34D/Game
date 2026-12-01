@@ -15,9 +15,9 @@ tags:
 workstream: backend
 related:
   - docs/reports/2026-04-27-stato-arte-completo-vertical-slice.md
-  - docs/planning/2026-04-28-next-session-handoff.md
-  - docs/planning/2026-04-27-sprint-11-biome-chip-handoff.md
-  - docs/planning/2026-04-27-sprint-10-qbn-debrief-handoff.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-04-28-next-session-handoff.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-11-biome-chip-handoff.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-10-qbn-debrief-handoff.md
 ---
 
 # Sprint 12 — Mating lifecycle wire — Surface-DEAD #4 closure
@@ -38,7 +38,7 @@ Sprint 12 chiude wirando il debrief. Backend pure helper computa pair survivors 
 
 ### Backend
 
-**Helper nuovo** [`apps/backend/services/mating/computeMatingEligibles.js`](../../apps/backend/services/mating/computeMatingEligibles.js) (~120 LOC):
+**Helper nuovo** [`apps/backend/services/mating/computeMatingEligibles.js`](../../../../apps/backend/services/mating/computeMatingEligibles.js) (~120 LOC):
 
 - Pure helper: zero side effects, zero IO
 - API: `computeMatingEligibles(survivors, encounterBiomeId, options?)` → `Array<{parent_a_id, parent_b_id, parent_a_name, parent_b_name, biome_id, can_mate, expected_offspring_count, reason?}>`
@@ -48,7 +48,7 @@ Sprint 12 chiude wirando il debrief. Backend pure helper computa pair survivors 
 - `DEFAULT_OFFSPRING_PER_PAIR=1` (rollMatingOffspring spec)
 - Opzionale `options.metaTracker`: gate via `tracker.canMate(npcId)` per coppia (a AND b passano gate). Graceful: throw → fallback permissivo (entry.can_mate stays true).
 
-**Wire** [`apps/backend/services/rewardEconomy.js`](../../apps/backend/services/rewardEconomy.js) `buildDebriefSummary`:
+**Wire** [`apps/backend/services/rewardEconomy.js`](../../../../apps/backend/services/rewardEconomy.js) `buildDebriefSummary`:
 
 - Aggiunto field `mating_eligibles[]` solo on victory + best-effort require pattern (mirror QBN narrative event Sprint 10).
 - Defeat / timeout / 0-1 survivor → empty array.
@@ -56,7 +56,7 @@ Sprint 12 chiude wirando il debrief. Backend pure helper computa pair survivors 
 
 ### Frontend
 
-**Module nuovo** [`apps/play/src/lineagePanel.js`](../../apps/play/src/lineagePanel.js) (~90 LOC):
+**Module nuovo** [`apps/play/src/lineagePanel.js`](../../../../apps/play/src/lineagePanel.js) (~90 LOC):
 
 - Pure `formatLineageCard(entry)` → HTML pair card. XSS escape su tutti i campi user-injected (parent names, parent ids, biome label).
 - Pure `formatLineageList(eligibles)` → concat cards skip malformed inline.
@@ -65,7 +65,7 @@ Sprint 12 chiude wirando il debrief. Backend pure helper computa pair survivors 
 - Plural offspring label: "+1 offspring" vs "+3 offsprings" quando count>1.
 - Falsy/zero/negative offspring count → fallback 1.
 
-**Wire** [`apps/play/src/debriefPanel.js`](../../apps/play/src/debriefPanel.js):
+**Wire** [`apps/play/src/debriefPanel.js`](../../../../apps/play/src/debriefPanel.js):
 
 - Import `renderLineageEligibles` da `./lineagePanel.js`
 - HTML slot in render template: `<div id="db-lineage-section">` con title `🏠 Lineage Eligibili` + `<div id="db-lineage-list">`
@@ -73,12 +73,12 @@ Sprint 12 chiude wirando il debrief. Backend pure helper computa pair survivors 
 - Setter API nuovo: `setLineageEligibles(payload)` accept array | null
 - Render function nuovo: `renderLineage()` registered in main `render()` (gated `state.outcome !== 'defeat' && !== 'timeout'`)
 
-**Wire** [`apps/play/src/phaseCoordinator.js`](../../apps/play/src/phaseCoordinator.js):
+**Wire** [`apps/play/src/phaseCoordinator.js`](../../../../apps/play/src/phaseCoordinator.js):
 
 - In `applyPhase('debrief')` block: pipe `bridge?.lastDebrief?.mating_eligibles` → `dbApi.setLineageEligibles(...)` (mirror QBN narrative event pattern)
 - Try-catch graceful: lineage optional, non blocca debrief
 
-**CSS scope** [`apps/play/src/debriefPanel.css`](../../apps/play/src/debriefPanel.css):
+**CSS scope** [`apps/play/src/debriefPanel.css`](../../../../apps/play/src/debriefPanel.css):
 
 - `.db-lineage-section`, `.db-lineage-card`, `.db-lineage-pair`, `.db-lineage-parent`, `.db-lineage-x`, `.db-lineage-meta`, `.db-lineage-offspring`, `.db-lineage-biome`
 - Style: linear-gradient gold (#1f1a14 → #14110b) + serif italic body + 3px gold left-border (#ffd166) + offspring badge con border accent gold + biome chip caps con color #b9a87c
@@ -234,7 +234,7 @@ git add apps/backend/services/mating/computeMatingEligibles.js \
         tests/play/lineagePanel.test.js \
         docs/reports/2026-04-27-stato-arte-completo-vertical-slice.md \
         CLAUDE.md COMPACT_CONTEXT.md BACKLOG.md \
-        docs/planning/2026-04-28-sprint-12-mating-lifecycle-handoff.md
+        docs/archive/historical-snapshots/planning-handoffs/2026-04-28-sprint-12-mating-lifecycle-handoff.md
 
 git commit -m "$(cat <<'EOF'
 feat(p2): Sprint 12 — Mating lifecycle wire (§C.2 Surface-DEAD #4 killer, 7/8)

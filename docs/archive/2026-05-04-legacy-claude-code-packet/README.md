@@ -71,4 +71,4 @@ Non importare YAML legacy direttamente in Godot v2. Vedi `01_context/NO_DIRECT_I
 
 ## Companion packet — Ferrospora image pipeline
 
-Companion packet `ferrospora_image_pipeline_decision_pack_v1.zip` (12KB) target Game-Godot-v2 repo (out-of-scope here). Drop quando Sprint M.3 asset import live. Vedi [`docs/planning/2026-05-06-ferrospora-pipeline-handoff.md`](../../planning/2026-05-06-ferrospora-pipeline-handoff.md) per deployment notes.
+Companion packet `ferrospora_image_pipeline_decision_pack_v1.zip` (12KB) target Game-Godot-v2 repo (out-of-scope here). Drop quando Sprint M.3 asset import live. Vedi [`docs/planning/2026-05-06-ferrospora-pipeline-handoff.md`](../historical-snapshots/planning-handoffs/2026-05-06-ferrospora-pipeline-handoff.md) per deployment notes.

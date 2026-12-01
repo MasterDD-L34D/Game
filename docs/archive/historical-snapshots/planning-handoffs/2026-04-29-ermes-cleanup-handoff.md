@@ -24,7 +24,7 @@ related:
 
 ## Resume trigger phrase canonical
 
-> _"leggi docs/planning/2026-04-29-ermes-cleanup-handoff.md, verifica stato main + master-dd ha eseguito rubric session Spike POC verdict X/Y/N → procedi A1 OR Sprint G.2b OR ERMES E7"_
+> _"leggi docs/archive/historical-snapshots/planning-handoffs/2026-04-29-ermes-cleanup-handoff.md, verifica stato main + master-dd ha eseguito rubric session Spike POC verdict X/Y/N → procedi A1 OR Sprint G.2b OR ERMES E7"_
 
 ## 1. Stato main (post ondata 4 PR 2026-04-29)
 
@@ -203,7 +203,7 @@ STOP:
 
 VERDICT — Comunica Claude:
   10. Apri nuova sessione Claude Code + paste trigger phrase canonical:
-      "leggi docs/planning/2026-04-29-ermes-cleanup-handoff.md,
+      "leggi docs/archive/historical-snapshots/planning-handoffs/2026-04-29-ermes-cleanup-handoff.md,
        verifica stato main + master-dd ha eseguito rubric session
        Spike POC verdict X/Y/N → procedi A1 OR Sprint G.2b OR ERMES E7"
 ```

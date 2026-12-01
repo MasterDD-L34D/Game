@@ -55,7 +55,7 @@ Pipeline manuale image generation per **Ferrospora UI Art Pass v1** (combat pane
 
 **Trigger condition**: Sprint M.3 asset import live (post-Sprint M.1 Godot bootstrap completato).
 
-**Plan v3 reference**: [`docs/planning/2026-04-29-master-execution-plan-v3.md §FASE 2 Sprint M.3`](2026-04-29-master-execution-plan-v3.md).
+**Plan v3 reference**: [`docs/planning/2026-04-29-master-execution-plan-v3.md §FASE 2 Sprint M.3`](../../../planning/2026-04-29-master-execution-plan-v3.md).
 
 **Drop sequence**:
 
@@ -129,4 +129,4 @@ Pipeline è purely additive (nuove cartelle + Python tools standalone). Reversib
 
 ## Companion archive
 
-Companion legacy packet archived in [`docs/archive/2026-05-04-legacy-claude-code-packet/`](../archive/2026-05-04-legacy-claude-code-packet/README.md) (audit reference + workflow templates).
+Companion legacy packet archived in [`docs/archive/2026-05-04-legacy-claude-code-packet/`](../../2026-05-04-legacy-claude-code-packet/README.md) (audit reference + workflow templates).

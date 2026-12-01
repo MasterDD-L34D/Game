@@ -179,7 +179,7 @@ node --test tests/ai/*.test.js          # 307/307 green
 node --test tests/services/*.test.js    # 39/39 green
 
 # Read handoff + plan
-# docs/planning/2026-04-26-next-session-handoff-M14-C.md  ← questo file
+# docs/archive/historical-snapshots/planning-handoffs/2026-04-26-next-session-handoff-M14-C.md  ← questo file
 # docs/planning/2026-04-25-M14-A-elevation-terrain.md     ← plan M14-A/B
 # docs/research/triangle-strategy-transfer-plan.md        ← design spec
 

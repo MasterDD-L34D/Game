@@ -133,9 +133,9 @@ Per ogni voce identified:
 
 ### Audit precedenti
 
-- [`docs/reports/2026-04-27-stato-arte-completo-vertical-slice.md`](../reports/2026-04-27-stato-arte-completo-vertical-slice.md) — §C.2 Engine LIVE Surface DEAD analysis (8/8 chiusi 2026-04-27)
-- [`docs/research/2026-04-26-cross-game-extraction-MASTER.md`](../research/2026-04-26-cross-game-extraction-MASTER.md) §4 — anti-pattern dominance
-- [`docs/research/2026-04-26-agent-integration-plan-DETAILED.md`](../research/2026-04-26-agent-integration-plan-DETAILED.md) §4 — agent tooling per audit
+- [`docs/reports/2026-04-27-stato-arte-completo-vertical-slice.md`](../../../reports/2026-04-27-stato-arte-completo-vertical-slice.md) — §C.2 Engine LIVE Surface DEAD analysis (8/8 chiusi 2026-04-27)
+- [`docs/research/2026-04-26-cross-game-extraction-MASTER.md`](../../../research/2026-04-26-cross-game-extraction-MASTER.md) §4 — anti-pattern dominance
+- [`docs/research/2026-04-26-agent-integration-plan-DETAILED.md`](../../../research/2026-04-26-agent-integration-plan-DETAILED.md) §4 — agent tooling per audit
 
 ### Stub registries esistenti
 
@@ -144,7 +144,7 @@ Per ogni voce identified:
 
 ### Museum cards index
 
-- [`docs/museum/MUSEUM.md`](../museum/MUSEUM.md) — 11 cards curated (5 score 5/5 + 6 score 4/5) — domain coverage 8/8 (100%)
+- [`docs/museum/MUSEUM.md`](../../../museum/MUSEUM.md) — 11 cards curated (5 score 5/5 + 6 score 4/5) — domain coverage 8/8 (100%)
 - Lifecycle: `excavated → curated → reviewed → revived | rejected`
 - **Solo `repo-archaeologist` scrive cards. Tutti agent leggono per cross-check pre research.**
 
@@ -182,7 +182,7 @@ Per ogni voce identified:
 
 OR
 
-> _"leggi docs/planning/2026-05-05-repo-content-audit-handoff.md, esegui Phase 1+2+3 sequenziale, ship cleanup PR"_
+> _"leggi docs/archive/historical-snapshots/planning-handoffs/2026-05-05-repo-content-audit-handoff.md, esegui Phase 1+2+3 sequenziale, ship cleanup PR"_
 
 ## Action items concrete entry-point next session
 

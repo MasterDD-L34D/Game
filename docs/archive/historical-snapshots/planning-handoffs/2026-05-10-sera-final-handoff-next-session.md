@@ -19,7 +19,7 @@ Memory save ritual finale post user trigger _"fai i rituali e tutti i passaggi s
 
 ### v37 delta sera (20 PR post-v36 51 PR baseline)
 
-Vedi tabella completa in [BACKLOG.md](../../BACKLOG.md) §"FULL Sprint Q+ closure + close-gaps cascade".
+Vedi tabella completa in [BACKLOG.md](../../../../BACKLOG.md) §"FULL Sprint Q+ closure + close-gaps cascade".
 
 Highlight:
 
@@ -135,15 +135,15 @@ Priorità ordinata:
 
 ## Reference docs canonical
 
-- [docs/adr/ADR-2026-05-05-cutover-godot-v2-fase-3-formal.md §13.3](../adr/ADR-2026-05-05-cutover-godot-v2-fase-3-formal.md) — Phase B verdict γ default
-- [docs/adr/ADR-2026-05-10-sprint-q-plus-lineage-merge-shipped.md](../adr/ADR-2026-05-10-sprint-q-plus-lineage-merge-shipped.md) — Sprint Q+ closure ADR
-- [docs/research/2026-05-10-trait-orphan-a-keep-assignment-proposal.md](../research/2026-05-10-trait-orphan-a-keep-assignment-proposal.md) — biome-aligned ASSIGN-A proposal
-- [docs/research/2026-05-10-trait-orphan-audit-batch-review.md](../research/2026-05-10-trait-orphan-audit-batch-review.md) — full audit table 109 orphan
-- [docs/research/2026-05-10-ancestors-297-reentry-audit.md](../research/2026-05-10-ancestors-297-reentry-audit.md) — V9 reentry audit corrections
-- [docs/museum/cards/ancestors-297-orphan-2026-05-10.md](../museum/cards/ancestors-297-orphan-2026-05-10.md) — M-2026-05-10-001 ancestors-297-orphan
-- [docs/museum/cards/evo-swarm-run-5-discarded-claims.md](../museum/cards/evo-swarm-run-5-discarded-claims.md) — M-2026-05-08-001 swarm discarded
-- [COMPACT_CONTEXT.md v37](../../COMPACT_CONTEXT.md) — sessione snapshot 30s
-- [BACKLOG.md](../../BACKLOG.md) §FULL Sprint Q+ closure — ticket cumulative
+- [docs/adr/ADR-2026-05-05-cutover-godot-v2-fase-3-formal.md §13.3](../../../adr/ADR-2026-05-05-cutover-godot-v2-fase-3-formal.md) — Phase B verdict γ default
+- [docs/adr/ADR-2026-05-10-sprint-q-plus-lineage-merge-shipped.md](../../../adr/ADR-2026-05-10-sprint-q-plus-lineage-merge-shipped.md) — Sprint Q+ closure ADR
+- [docs/research/2026-05-10-trait-orphan-a-keep-assignment-proposal.md](../../../research/2026-05-10-trait-orphan-a-keep-assignment-proposal.md) — biome-aligned ASSIGN-A proposal
+- [docs/research/2026-05-10-trait-orphan-audit-batch-review.md](../../../research/2026-05-10-trait-orphan-audit-batch-review.md) — full audit table 109 orphan
+- [docs/research/2026-05-10-ancestors-297-reentry-audit.md](../../../research/2026-05-10-ancestors-297-reentry-audit.md) — V9 reentry audit corrections
+- [docs/museum/cards/ancestors-297-orphan-2026-05-10.md](../../../museum/cards/ancestors-297-orphan-2026-05-10.md) — M-2026-05-10-001 ancestors-297-orphan
+- [docs/museum/cards/evo-swarm-run-5-discarded-claims.md](../../../museum/cards/evo-swarm-run-5-discarded-claims.md) — M-2026-05-08-001 swarm discarded
+- [COMPACT_CONTEXT.md v37](../../../../COMPACT_CONTEXT.md) — sessione snapshot 30s
+- [BACKLOG.md](../../../../BACKLOG.md) §FULL Sprint Q+ closure — ticket cumulative
 
 ## Lessons codified questa sessione
 

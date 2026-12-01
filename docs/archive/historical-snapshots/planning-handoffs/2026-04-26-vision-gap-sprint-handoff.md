@@ -48,7 +48,7 @@ verità promesse in `docs/core/` ma zero runtime. Chiusi 6 gap principali in
 - Backend: `/api/campaign/start` accetta `initial_trait_choice` (option_a|b|c)
 - Store: `onboardingChoice` + `acquiredTraits[]` su campaign
 - Frontend: `apps/play/src/onboardingPanel.js` overlay Disco Elysium 3-stage
-- Chiude: [docs/core/51-ONBOARDING-60S.md](../core/51-ONBOARDING-60S.md) Phase B
+- Chiude: [docs/core/51-ONBOARDING-60S.md](../../../core/51-ONBOARDING-60S.md) Phase B
 
 ### V2 Tri-Sorgente reward API ✅
 
@@ -62,7 +62,7 @@ verità promesse in `docs/core/` ma zero runtime. Chiusi 6 gap principali in
 
 - `data/core/forms/form_pack_bias.yaml` machine-readable (16 MBTI × 3 pack)
 - `services/forms/formPackRecommender.js` — d20/d12 branches
-- Chiude tabella canonical in [PI-Pacchetti-Forme.md](../core/PI-Pacchetti-Forme.md)
+- Chiude tabella canonical in [PI-Pacchetti-Forme.md](../../../core/PI-Pacchetti-Forme.md)
 
 ### V5 SG earn formula ✅
 
@@ -78,7 +78,7 @@ verità promesse in `docs/core/` ma zero runtime. Chiusi 6 gap principali in
 - matchAffix vocabulary (termico→fire, sabbia→sand, etc.)
 - Archetype primary 3x, support 2x, affix 1.5x per match, cap 3x
 - **Wired** in `reinforcementSpawner.pickPoolEntry` (optional hook)
-- Chiude [28-NPC_BIOMI_SPAWN.md](../core/28-NPC_BIOMI_SPAWN.md) "biomi guidano spawn"
+- Chiude [28-NPC_BIOMI_SPAWN.md](../../../core/28-NPC_BIOMI_SPAWN.md) "biomi guidano spawn"
 
 ### Telemetry endpoint ✅
 
@@ -176,5 +176,5 @@ verità promesse in `docs/core/` ma zero runtime. Chiusi 6 gap principali in
 
 - PR: [#1726](https://github.com/MasterDD-L34D/Game/pull/1726)
 - Branch: `feat/p5-vision-gaps`
-- ADR: [ADR-2026-04-26-sg-earn-mixed.md](../adr/ADR-2026-04-26-sg-earn-mixed.md)
+- ADR: [ADR-2026-04-26-sg-earn-mixed.md](../../../adr/ADR-2026-04-26-sg-earn-mixed.md)
 - Filosofia: `Archivio_Libreria_Operativa_Progetti/02_LIBRARY/02_Modules_Starter_Packs_and_Best_Of.md` (Feature Cancellation + Technical Task Breaker applicati)

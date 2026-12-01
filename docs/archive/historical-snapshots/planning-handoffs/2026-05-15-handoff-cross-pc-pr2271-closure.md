@@ -19,7 +19,7 @@ Apri Claude Code su altro PC nel repo Game, prompt:
 ```
 Riprendo lavoro PR #2271 branch claude/analyze-ecosystem-infrastructure-W4Lyf.
 Leggi in ordine:
-  1. docs/planning/2026-05-15-handoff-cross-pc-pr2271-closure.md (this doc)
+  1. docs/archive/historical-snapshots/planning-handoffs/2026-05-15-handoff-cross-pc-pr2271-closure.md (this doc)
   2. docs/adr/ADR-2026-05-15-species-catalog-schema-fork-resolution.md (Q1 migration)
   3. docs/museum/cards/phase-3-path-d-hybrid-pattern-abc.md (methodology)
   4. PR #2271 status CI + Codex reviews

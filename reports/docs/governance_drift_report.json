@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T19:05:15+00:00",
+  "generated_at": "2026-12-01T19:07:49+00:00",
   "summary": {
-    "total": 666,
+    "total": 662,
     "errors": 0,
-    "warnings": 666
+    "warnings": 662
   },
   "issues": [
     {
@@ -3963,38 +3963,14 @@
     {
       "level": "warning",
       "code": "broken_doc_pin",
-      "path": "docs/planning/2026-04-25-illuminator-orchestra-handoff.md",
-      "message": "citato da COMPACT_CONTEXT.md:1313, non esiste su disco"
-    },
-    {
-      "level": "warning",
-      "code": "broken_doc_pin",
       "path": "docs/planning/2026-04-27-skiv-personal-sprint-handoff.md",
       "message": "citato da tools/py/batch_calibrate_skiv_solo_pack.py:13, non esiste su disco"
     },
     {
       "level": "warning",
       "code": "broken_doc_pin",
-      "path": "docs/planning/2026-04-27-sprint-1-5-autonomous-handoff.md",
-      "message": "citato da BACKLOG.md:1341, non esiste su disco"
-    },
-    {
-      "level": "warning",
-      "code": "broken_doc_pin",
       "path": "docs/planning/2026-05-07-cutover-handoff-alternative-qa.md",
       "message": "citato da tools/ts/tests/playwright/phone/phase-flow-ws.spec.ts:794, non esiste su disco"
-    },
-    {
-      "level": "warning",
-      "code": "broken_doc_pin",
-      "path": "docs/planning/2026-05-07-phase-a-handoff-next-session.md",
-      "message": "citato da COMPACT_CONTEXT.md:464, non esiste su disco"
-    },
-    {
-      "level": "warning",
-      "code": "broken_doc_pin",
-      "path": "docs/planning/2026-05-09-fase1-2-handoff-next-session.md",
-      "message": "citato da COMPACT_CONTEXT.md:478, non esiste su disco"
     },
     {
       "level": "warning",
@@ -4411,6 +4387,21 @@
     ],
     "docs/archive/historical-snapshots/2026-05-15_species-deprecation/": [
       "tools/py/check_derived_reproducible.py:192"
+    ],
+    "docs/archive/historical-snapshots/planning-handoffs/2026-04-25-illuminator-orchestra-handoff.md": [
+      "COMPACT_CONTEXT.md:1313"
+    ],
+    "docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-1-5-autonomous-handoff.md": [
+      "BACKLOG.md:1341"
+    ],
+    "docs/archive/historical-snapshots/planning-handoffs/2026-05-07-phase-a-handoff-next-session.md": [
+      "COMPACT_CONTEXT.md:464",
+      "COMPACT_CONTEXT.md:470",
+      "COMPACT_CONTEXT.md:669",
+      "COMPACT_CONTEXT.md:694"
+    ],
+    "docs/archive/historical-snapshots/planning-handoffs/2026-05-09-fase1-2-handoff-next-session.md": [
+      "COMPACT_CONTEXT.md:478"
     ],
     "docs/balance/": [
       "tools/docs_governance_migrator.py:39",
@@ -5091,9 +5082,6 @@
     "docs/planning/2026-04-25-M14-A-elevation-terrain.md": [
       "CHANGELOG.md:78"
     ],
-    "docs/planning/2026-04-25-illuminator-orchestra-handoff.md": [
-      "COMPACT_CONTEXT.md:1313"
-    ],
     "docs/planning/2026-04-25-mutation-system-design.md": [
       "apps/backend/services/mutations/mutationCatalogLoader.js:18"
     ],
@@ -5105,9 +5093,6 @@
     ],
     "docs/planning/2026-04-27-skiv-personal-sprint-handoff.md": [
       "tools/py/batch_calibrate_skiv_solo_pack.py:13"
-    ],
-    "docs/planning/2026-04-27-sprint-1-5-autonomous-handoff.md": [
-      "BACKLOG.md:1341"
     ],
     "docs/planning/2026-04-28-asset-sourcing-strategy.md": [
       "COMPACT_CONTEXT.md:1181"
@@ -5135,12 +5120,6 @@
     "docs/planning/2026-05-07-cutover-handoff-alternative-qa.md": [
       "tools/ts/tests/playwright/phone/phase-flow-ws.spec.ts:794"
     ],
-    "docs/planning/2026-05-07-phase-a-handoff-next-session.md": [
-      "COMPACT_CONTEXT.md:464",
-      "COMPACT_CONTEXT.md:470",
-      "COMPACT_CONTEXT.md:669",
-      "COMPACT_CONTEXT.md:694"
-    ],
     "docs/planning/2026-05-08-sprint-q-kickoff-coordination.md": [
       "BACKLOG.md:930",
       "COMPACT_CONTEXT.md:464",
@@ -5149,9 +5128,6 @@
     "docs/planning/2026-05-08-sprint-q-lineage-merge-etl-scoping.md": [
       "OPEN_DECISIONS.md:226",
       "OPEN_DECISIONS.md:242"
-    ],
-    "docs/planning/2026-05-09-fase1-2-handoff-next-session.md": [
-      "COMPACT_CONTEXT.md:478"
     ],
     "docs/planning/2026-05-10-sprint-q-plus-full-scope-codification.md": [
       "OPEN_DECISIONS.md:225",

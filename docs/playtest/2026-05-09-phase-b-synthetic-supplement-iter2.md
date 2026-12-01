@@ -137,7 +137,7 @@ Cumulative Claude effort 7-day cycle: ~15-20min + zero master-dd burden.
 - ADR canonical: [`docs/adr/ADR-2026-05-05-cutover-godot-v2-fase-3-formal.md`](../adr/ADR-2026-05-05-cutover-godot-v2-fase-3-formal.md) §5 + §6 amendment Day 2/7
 - Iter1 baseline: [`docs/playtest/2026-05-08-phase-b-synthetic-supplement-iter1.md`](2026-05-08-phase-b-synthetic-supplement-iter1.md)
 - Workflow doc: [`docs/playtest/AGENT_DRIVEN_WORKFLOW.md`](AGENT_DRIVEN_WORKFLOW.md)
-- Handoff: [`docs/planning/2026-05-07-phase-a-handoff-next-session.md`](../planning/2026-05-07-phase-a-handoff-next-session.md)
+- Handoff: [`docs/planning/2026-05-07-phase-a-handoff-next-session.md`](../archive/historical-snapshots/planning-handoffs/2026-05-07-phase-a-handoff-next-session.md)
 - OD tracker: [`OPEN_DECISIONS.md`](../../OPEN_DECISIONS.md) OD-017 + OD-021
 
 ## 9. Status

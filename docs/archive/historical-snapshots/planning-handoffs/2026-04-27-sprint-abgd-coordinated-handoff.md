@@ -16,7 +16,7 @@ related:
   - docs/research/2026-04-27-strategy-games-mechanics-extraction.md
   - docs/research/2026-04-27-strategy-games-tech-extraction.md
   - docs/reports/2026-04-27-stato-arte-completo-vertical-slice.md
-  - docs/planning/2026-04-27-bundle-b-recovery-handoff.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-04-27-bundle-b-recovery-handoff.md
 ---
 
 # Sprint α + β + γ + δ Coordinated Execution Handoff
@@ -223,7 +223,7 @@ Push + PR title "feat(combat): Sprint α — 5 tactical mechanics (Phoenix Point
 Per loadare questo piano e continuare da fase corrente:
 
 ```
-read docs/planning/2026-04-27-sprint-abgd-coordinated-handoff.md.
+read docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-abgd-coordinated-handoff.md.
 verifica §6 progress tracking — quale fase corrente?
 se Phase 1 not started: spawn α + γ paralleli (vedi §2.3 + §2.5 prompts).
 se Phase 1 done: spawn β + δ paralleli (vedi §2.4 + §2.6 prompts).
@@ -485,7 +485,7 @@ Commit message: "feat(meta): Sprint δ Meta Systemic — 4 patterns (CK3 DNA + S
 
 Per **qualsiasi sessione futura** (qualsiasi PC):
 
-> "leggi docs/planning/2026-04-27-sprint-abgd-coordinated-handoff.md, verifica §6 progress, esegui fase corrente"
+> "leggi docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-abgd-coordinated-handoff.md, verifica §6 progress, esegui fase corrente"
 
 Single comando autosufficiente. Doc contiene tutto context necessario per continuare cross-PC.
 

@@ -16,7 +16,7 @@ review_cycle_days: 14
 **Phase 1** (static scan 3 agent parallel) + **Phase 3** (triage + cleanup PRs) eseguiti.
 **Phase 2** (live runtime probe) pendente — non bloccante cutover.
 
-Report canonical: [`docs/reports/2026-05-05-repo-audit-static-scan.md`](../reports/2026-05-05-repo-audit-static-scan.md)
+Report canonical: [`docs/reports/2026-05-05-repo-audit-static-scan.md`](../../../reports/2026-05-05-repo-audit-static-scan.md)
 
 ---
 

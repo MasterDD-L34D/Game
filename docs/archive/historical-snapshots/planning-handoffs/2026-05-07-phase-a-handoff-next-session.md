@@ -9,7 +9,7 @@ language: it
 review_cycle_days: 7
 related:
   - docs/adr/ADR-2026-05-05-cutover-godot-v2-fase-3-formal.md
-  - docs/planning/2026-05-07-cutover-handoff-alternative-qa.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-05-07-cutover-handoff-alternative-qa.md
   - docs/playtest/AGENT_DRIVEN_WORKFLOW.md
   - docs/playtest/2026-05-07-phone-smoke-bundle-rca.md
   - docs/planning/2026-04-29-master-execution-plan-v3.md
@@ -150,7 +150,7 @@ Per `docs/playtest/AGENT_DRIVEN_WORKFLOW.md` adoption roadmap:
 
 ## Cascade auto-merge L3 — Day 1 sera 2026-05-07 (post-handoff update)
 
-User formal authorization 2026-05-07 sera grant L3 blanket auto-merge. Codified [`ADR-2026-05-07-auto-merge-authorization-l3`](../adr/ADR-2026-05-07-auto-merge-authorization-l3.md). 4 PR cascade ~17min (~2-3x speedup vs master-dd manual gate baseline):
+User formal authorization 2026-05-07 sera grant L3 blanket auto-merge. Codified [`ADR-2026-05-07-auto-merge-authorization-l3`](../../../adr/ADR-2026-05-07-auto-merge-authorization-l3.md). 4 PR cascade ~17min (~2-3x speedup vs master-dd manual gate baseline):
 
 | #   | PR                                                              | Repo     | SHA        | UTC merge time            |
 | --- | --------------------------------------------------------------- | -------- | ---------- | ------------------------- |
@@ -347,7 +347,7 @@ Causa: user trigger phrase anticipato. Razionale per accettarlo:
 - Zero functional regression Day 1 → Day 2 → Day 3
 - Iter3 hardware-equivalent: host reconnect 30.9s grace + WS RTT p95 441ms (zero degradation)
 - Bug bundle B5+B6+B7+B8+B9+B10 + Iter3 item 2+3 tutti verdi
-- Doc canonical: [`docs/playtest/2026-05-09-phase-b-synthetic-supplement-iter2.md`](../playtest/2026-05-09-phase-b-synthetic-supplement-iter2.md)
+- Doc canonical: [`docs/playtest/2026-05-09-phase-b-synthetic-supplement-iter2.md`](../../../playtest/2026-05-09-phase-b-synthetic-supplement-iter2.md)
 
 ### Phase A guard verified Day 3/7
 
@@ -393,7 +393,7 @@ Differenza vs precedenti tracking handoff/COMPACT:
 
 ## Resume trigger canonical (any PC)
 
-> _"leggi docs/planning/2026-05-07-phase-a-handoff-next-session.md, monitoring window day N + Phase B trigger eval"_
+> _"leggi docs/archive/historical-snapshots/planning-handoffs/2026-05-07-phase-a-handoff-next-session.md, monitoring window day N + Phase B trigger eval"_
 
 OR (post 7gg grace):
 
@@ -410,10 +410,10 @@ OR (post 7gg grace):
 
 ## Cross-ref
 
-- [ADR-2026-05-05](../adr/ADR-2026-05-05-cutover-godot-v2-fase-3-formal.md) — Phase A ACCEPTED
+- [ADR-2026-05-05](../../../adr/ADR-2026-05-05-cutover-godot-v2-fase-3-formal.md) — Phase A ACCEPTED
 - [PR #2088](https://github.com/MasterDD-L34D/Game/pull/2088) — ADR ACCEPTED merge
-- [docs/planning/2026-05-07-cutover-handoff-alternative-qa.md](2026-05-07-cutover-handoff-alternative-qa.md) — alternative QA philosophy origin
-- [docs/playtest/AGENT_DRIVEN_WORKFLOW.md](../playtest/AGENT_DRIVEN_WORKFLOW.md) — Tier 1 canonical workflow
-- [docs/playtest/2026-05-07-phone-smoke-bundle-rca.md](../playtest/2026-05-07-phone-smoke-bundle-rca.md) — B6+B7+B8 forensic
+- [docs/archive/historical-snapshots/planning-handoffs/2026-05-07-cutover-handoff-alternative-qa.md](2026-05-07-cutover-handoff-alternative-qa.md) — alternative QA philosophy origin
+- [docs/playtest/AGENT_DRIVEN_WORKFLOW.md](../../../playtest/AGENT_DRIVEN_WORKFLOW.md) — Tier 1 canonical workflow
+- [docs/playtest/2026-05-07-phone-smoke-bundle-rca.md](../../../playtest/2026-05-07-phone-smoke-bundle-rca.md) — B6+B7+B8 forensic
 - Memory: `~/.claude/projects/.../memory/project_phone_smoke_2026_05_07_b8_fix.md`
 - Memory: `~/.claude/projects/.../memory/feedback_agent_browser_playtest_pattern.md`

@@ -24,8 +24,8 @@ tags:
 related:
   - docs/skiv/CANONICAL.md
   - docs/planning/2026-04-25-skiv-monitor-plan.md
-  - docs/planning/2026-04-25-illuminator-orchestra-handoff.md
-  - docs/planning/2026-04-27-sprint-abgd-coordinated-handoff.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-04-25-illuminator-orchestra-handoff.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-abgd-coordinated-handoff.md
   - data/derived/skiv_monitor/state.json
   - reports/incoming/ancestors/ancestors_neurons_dump_v07_wiki_recovery.csv
 ---
@@ -220,7 +220,7 @@ Phase 4 (synthesis): Skiv state recompute + handoff next session
 
 **Resume command** (any session):
 
-> _"leggi `docs/planning/2026-04-27-skiv-personal-sprint-handoff.md`, verifica §6 progress, esegui fase corrente"_
+> _"leggi `docs/archive/historical-snapshots/planning-handoffs/2026-04-27-skiv-personal-sprint-handoff.md`, verifica §6 progress, esegui fase corrente"_
 
 **Pre-spawn checklist** (riusa pattern abgd handoff §3.2):
 
@@ -264,7 +264,7 @@ Phase 4 (synthesis): Skiv state recompute + handoff next session
 ```
 Spawn general-purpose agent background.
 Branch: feat/skiv-goal-1-encounter-solo-pack-2026-04-28 da origin/main.
-Read context: docs/planning/2026-04-27-skiv-personal-sprint-handoff.md §2 Goal 1.
+Read context: docs/archive/historical-snapshots/planning-handoffs/2026-04-27-skiv-personal-sprint-handoff.md §2 Goal 1.
 Read shipped: apps/backend/services/combat/sgTracker.js (mirror), apps/backend/services/combat/morale.js (status pattern Sprint α #1959).
 
 Implementa in 1 PR:
@@ -284,7 +284,7 @@ Push + PR title 'feat(skiv): Goal 1 — encounter Skiv solo vs Pulverator pack (
 ```
 Spawn general-purpose agent background.
 Branch: feat/skiv-goal-2-echolocation-pulse-2026-04-28 da origin/main.
-Read context: docs/planning/2026-04-27-skiv-personal-sprint-handoff.md §2 Goal 2.
+Read context: docs/archive/historical-snapshots/planning-handoffs/2026-04-27-skiv-personal-sprint-handoff.md §2 Goal 2.
 Read shipped: apps/play/src/render.js drawCounterBadge (PR #1932), drawTooltip3Tier (PR #1960).
 
 Implementa in 1 PR:
@@ -304,7 +304,7 @@ Push + PR title 'feat(skiv): Goal 2 — echolocation fog-of-war pulse (sense sur
 ```
 Spawn general-purpose agent background.
 Branch: feat/skiv-goal-3-thoughts-ritual-2026-04-28 da origin/main (verify Goal 1+2 merged).
-Read context: docs/planning/2026-04-27-skiv-personal-sprint-handoff.md §2 Goal 3.
+Read context: docs/archive/historical-snapshots/planning-handoffs/2026-04-27-skiv-personal-sprint-handoff.md §2 Goal 3.
 Read shipped: apps/play/src/thoughtsPanel.js + apps/backend/services/narrative/innerVoice.js (#1945).
 
 Implementa in 1 PR:
@@ -325,7 +325,7 @@ Push + PR title 'feat(skiv): Goal 3 — thoughts ritual choice UI (Disco extensi
 ```
 Spawn general-purpose agent background.
 Branch: feat/skiv-goal-4-legacy-ritual-2026-04-28 da origin/main (verify Goal 3 merged).
-Read context: docs/planning/2026-04-27-skiv-personal-sprint-handoff.md §2 Goal 4.
+Read context: docs/archive/historical-snapshots/planning-handoffs/2026-04-27-skiv-personal-sprint-handoff.md §2 Goal 4.
 Read shipped: apps/backend/services/generation/lineagePropagator.js (#1918+#1924).
 
 Implementa in 1 PR:
@@ -391,7 +391,7 @@ Push + PR title 'feat(skiv): Goal 4 — legacy death ritual choice (P2 cross-gen
 
 Per qualsiasi sessione futura (qualsiasi PC):
 
-> _"leggi docs/planning/2026-04-27-skiv-personal-sprint-handoff.md, verifica §6 progress, esegui fase corrente"_
+> _"leggi docs/archive/historical-snapshots/planning-handoffs/2026-04-27-skiv-personal-sprint-handoff.md, verifica §6 progress, esegui fase corrente"_
 
 Single comando autosufficiente. Cross-PC team coordinato via §6 progress table inline.
 

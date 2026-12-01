@@ -22,7 +22,7 @@ related:
   - docs/research/triangle-strategy-transfer-plan.md
   - docs/qa/2026-04-24-coop-phase-validation-pre-playtest.md
   - docs/adr/ADR-2026-04-20-m11-jackbox-phase-a.md
-  - docs/planning/2026-04-24-session-handoff-compact.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-04-24-session-handoff-compact.md
 ---
 
 # M14-A Plan — Elevation + Terrain Reactions + Coop Hardening

@@ -9,7 +9,7 @@ review_cycle_days: 30
 related:
   - docs/adr/ADR-2026-05-02-species-ecology-schema.md
   - docs/planning/2026-04-25-creature-concept-catalog.md
-  - docs/planning/2026-04-25-parallel-sprint-jobs-wire-handoff.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-04-25-parallel-sprint-jobs-wire-handoff.md
   - data/core/species_expansion.yaml
   - data/encounters/enc_savana_pack_clash.yaml
 ---

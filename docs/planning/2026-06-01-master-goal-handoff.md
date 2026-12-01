@@ -72,7 +72,7 @@ GOAL MASTER — sei il COORDINATORE UNICO cross-session. Chiudi tutto il backlog
 
 ## STEP 0 — Onboarding + INVENTARIO (PRIMA di tutto)
 1. Memory: C:/Users/edusc/.claude/projects/C--dev-Game/memory/project_phasec_job_perks_plan.md + MEMORY.md (indice TUTTE le sessioni).
-2. Handoff: docs/planning/2026-06-01-master-goal-handoff.md (questo) + docs/planning/2026-05-31-parallel-sessions-sync-handoff.md.
+2. Handoff: docs/planning/2026-06-01-master-goal-handoff.md (questo) + docs/archive/historical-snapshots/planning-handoffs/2026-05-31-parallel-sessions-sync-handoff.md.
 3. INVENTARIO LIVE: `gh pr list --state open`; `git worktree list`. Per ogni PR: mergeable + Codex comments. Mappa ready/gated/owned-da-altra-sessione.
 4. MUSEO (museum-first OBBLIGATORIO): MUSEUM.md + M-2026-04-27-005 (Hades currency), M-2026-04-27-007 (MHS gene-grid + CoQ morphotype + Subnautica), M-2026-04-26-018 (biomes.yaml 2/7 campi a runtime = gap schede biomi), worldgen-bridge-species-network-glue.
 5. SoT: vault C:/dev/vault/Spaces/Dev/Evo-Tactics/core/26-ECONOMY_CANONICAL.md (PT 0-12/PP 0-3 consume-all/SG 0-3; PE=XP campaign) — il vault e' ora v7.2, ri-leggi fresh se serve. + data/core/jobs_expansion.yaml + biomes.yaml + species_catalog.json.

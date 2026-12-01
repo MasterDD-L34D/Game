@@ -10,7 +10,7 @@ language: it
 review_cycle_days: 30
 tags: [handoff, sprint, combat, ancient-beast, tier-s, beast-bond, reaction]
 related:
-  - docs/planning/2026-04-27-sprint-6-channel-resistance-handoff.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-6-channel-resistance-handoff.md
   - docs/adr/ADR-2026-04-27-creature-bond-reactions.md
   - docs/balance/2026-04-27-numeric-reference-canonical.md
   - data/core/companion/creature_bonds.yaml
