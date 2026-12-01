@@ -179,7 +179,7 @@ Se override decisione kill-60, allora:
 - [PlayGodot README](https://github.com/Randroids-Dojo/PlayGodot)
 - [GodotTestDriver README](https://github.com/chickensoft-games/GodotTestDriver)
 - [GUT (Godot Unit Test) docs](https://gut.readthedocs.io/)
-- Handoff: [`docs/planning/2026-05-07-phase-a-handoff-next-session.md`](../planning/2026-05-07-phase-a-handoff-next-session.md) §"Tier 2/3 deferred"
+- Handoff: [`docs/planning/2026-05-07-phase-a-handoff-next-session.md`](../archive/historical-snapshots/planning-handoffs/2026-05-07-phase-a-handoff-next-session.md) §"Tier 2/3 deferred"
 
 ## 8. Status
 

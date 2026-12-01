@@ -52,7 +52,7 @@ Audit packet 2026-05-04 era **largely outdated** post 14 PR shipped 2026-05-05/0
 | TASK_02 Legacy Job Recovery 6 job          | ✅ DONE                | 7 job (skirmisher+vanguard+warden+artificer+invoker+harvester+ranger) r1-r4 wired in `data/core/jobs.yaml` (PR [#1978](https://github.com/MasterDD-L34D/Game/pull/1978) + [#2057](https://github.com/MasterDD-L34D/Game/pull/2057)). 35 base + 8 expansion ability r3/r4. |
 | TASK_04 Mating/Lineage compare             | ✅ DONE                | Mating engine PR [#1879](https://github.com/MasterDD-L34D/Game/pull/1879) + Sprint 12 wire. LineagePropagator live.                                                                                                                                                       |
 | TASK_03 Gear/tag/surge review              | ⚠️ FUTURE              | Audit ha già declared "future Sprint" + "non canonical runtime". Defer plan v3.3+.                                                                                                                                                                                        |
-| TASK_00 + TASK_01 verify state + inventory | 📝 RUNNABLE            | Useful sanity check ma audit handoff già fatto sessione 2026-05-05 ([repo audit handoff](../../../planning/2026-05-05-repo-content-audit-handoff.md)).                                                                                                                    |
+| TASK_00 + TASK_01 verify state + inventory | 📝 RUNNABLE            | Useful sanity check ma audit handoff già fatto sessione 2026-05-05 ([repo audit handoff](../historical-snapshots/planning-handoffs/2026-05-05-repo-content-audit-handoff.md)).                                                                                                                    |
 
 ## Quando consultare questo archive
 
@@ -71,4 +71,4 @@ Non importare YAML legacy direttamente in Godot v2. Vedi `01_context/NO_DIRECT_I
 
 ## Companion packet — Ferrospora image pipeline
 
-Companion packet `ferrospora_image_pipeline_decision_pack_v1.zip` (12KB) target Game-Godot-v2 repo (out-of-scope here). Drop quando Sprint M.3 asset import live. Vedi [`docs/planning/2026-05-06-ferrospora-pipeline-handoff.md`](../../planning/2026-05-06-ferrospora-pipeline-handoff.md) per deployment notes.
+Companion packet `ferrospora_image_pipeline_decision_pack_v1.zip` (12KB) target Game-Godot-v2 repo (out-of-scope here). Drop quando Sprint M.3 asset import live. Vedi [`docs/planning/2026-05-06-ferrospora-pipeline-handoff.md`](../historical-snapshots/planning-handoffs/2026-05-06-ferrospora-pipeline-handoff.md) per deployment notes.

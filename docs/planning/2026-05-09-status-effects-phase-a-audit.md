@@ -15,7 +15,7 @@ review_cycle_days: 14
 > Sessione autonoma 2026-05-09. Obiettivo iniziale: implementare 5 stati Tier 1
 > come 5 mini-PR sequenziali. Audit Phase 1 ha rilevato che il runtime è già
 > **completo su main** (implementato tra 2026-04-25 e 2026-04-27, handoff
-> `docs/planning/2026-04-27-status-effects-phase-a-handoff.md`).
+> `docs/archive/historical-snapshots/planning-handoffs/2026-04-27-status-effects-phase-a-handoff.md`).
 > Questa sessione si focalizza sui **gap residui**.
 
 ## 1. Stato runtime su main (2026-05-09)

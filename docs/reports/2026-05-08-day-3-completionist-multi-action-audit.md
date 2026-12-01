@@ -196,7 +196,7 @@ Phase B trigger contingent (ADR §5 amendment Day 2):
 
 ## 7. Cross-ref
 
-- Handoff Phase A: [`docs/planning/2026-05-07-phase-a-handoff-next-session.md`](../planning/2026-05-07-phase-a-handoff-next-session.md)
+- Handoff Phase A: [`docs/planning/2026-05-07-phase-a-handoff-next-session.md`](../archive/historical-snapshots/planning-handoffs/2026-05-07-phase-a-handoff-next-session.md)
 - OD-022 pre-design preview: [`docs/research/2026-05-08-od-022-validator-pre-design.md`](../research/2026-05-08-od-022-validator-pre-design.md)
 - Museum card M-2026-05-08-001: [`docs/museum/cards/evo-swarm-run-5-discarded-claims.md`](../museum/cards/evo-swarm-run-5-discarded-claims.md)
 - ADR Phase B archive: [`docs/adr/ADR-2026-05-05-cutover-godot-v2-fase-3-formal.md`](../adr/ADR-2026-05-05-cutover-godot-v2-fase-3-formal.md) §6

@@ -28,7 +28,7 @@ Implementation cascade in successor PR (`feat/t3-species-2-candidate-ship`). Ved
 
 ## Scope
 
-Closure residuo post-trait orphan ASSIGN-A waves 0-7 (94/91 effective, vedi `docs/planning/2026-05-10-notte-trait-orphan-full-closure-handoff.md`):
+Closure residuo post-trait orphan ASSIGN-A waves 0-7 (94/91 effective, vedi `docs/archive/historical-snapshots/planning-handoffs/2026-05-10-notte-trait-orphan-full-closure-handoff.md`):
 
 - 2 trait T3 categorizzati **A-keep** (content backlog, assign next species wave) ma **non assegnati** in waves 0-7 perché richiedono species T3-capable slot lore-faithful, non disponibili nel roster current.
 - T3 slot scarcity audit 2026-05-10: roster T3-tier species sparso (3 entries in `data/core/species.yaml` line 547+835+868) vs trait T3+ pool ricco → mismatch coverage.
@@ -141,7 +141,7 @@ Post-verdict, spawn implementation ticket scoped (~1-2h totale per Candidate 1 +
 
 - `docs/research/2026-05-10-trait-orphan-audit-batch-review.md` — audit canonical 91 trait orphan + categorization A/B/C
 - `docs/research/2026-05-10-trait-orphan-a-keep-assignment-proposal.md` — A-keep wave assignment proposal
-- `docs/planning/2026-05-10-notte-trait-orphan-full-closure-handoff.md` — Wave 7 ASSIGN-A closure context
+- `docs/archive/historical-snapshots/planning-handoffs/2026-05-10-notte-trait-orphan-full-closure-handoff.md` — Wave 7 ASSIGN-A closure context
 - `data/core/00E-NAMING_STYLEGUIDE.md` — Latin genus/epithet styleguide
 - `data/traits/sensoriale/antenne_plasmatiche_tempesta.json` — trait JSON spec
 - `data/traits/offensivo/circolazione_supercritica.json` — trait JSON spec

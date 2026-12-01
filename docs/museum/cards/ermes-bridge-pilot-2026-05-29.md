@@ -81,7 +81,7 @@ curl http://localhost:3334/api/traits/suggestions
 - ADR canon parallela FASE 1: vault `Spaces/Dev/Evo-Tactics/adr/ADR-2026-05-29-trait-schema-canonization.md` -- merged Game PR #2427 2026-05-29.
 - Pattern reuse ADR-21c: [`docs/adr/ADR-2026-04-21c-trait-environmental-costs.md`](../../adr/ADR-2026-04-21c-trait-environmental-costs.md).
 - Plan ERMES E0-E8: [`docs/planning/2026-04-29-ermes-integration-plan.md`](../../planning/2026-04-29-ermes-integration-plan.md).
-- Cleanup-handoff: [`docs/planning/2026-04-29-ermes-cleanup-handoff.md`](../../planning/2026-04-29-ermes-cleanup-handoff.md).
+- Cleanup-handoff: [`docs/planning/2026-04-29-ermes-cleanup-handoff.md`](../../archive/historical-snapshots/planning-handoffs/2026-04-29-ermes-cleanup-handoff.md).
 - sot-drift-verifier preliminary verdict: vault `docs/research/2026-05-29-sot-drift-verifier-preliminary-verdict.md` -- NO_DRIFT high confidence.
 - Sprint I status verification: vault `docs/research/2026-05-29-sprint-i-status-verification.md` -- DEPRECATED post-pivot Godot 2026-04-29.
 

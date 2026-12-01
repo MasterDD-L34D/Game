@@ -270,7 +270,7 @@ Estratto da `data/core/ancestors/ancestors_rename_proposal_v1.yaml` (297 entries
 - Manifest: [reports/incoming/ancestors/ancestors_neurons_manifest_v07.json](../../reports/incoming/ancestors/ancestors_neurons_manifest_v07.json)
 - Style guide: [docs/core/00E-NAMING_STYLEGUIDE.md](../core/00E-NAMING_STYLEGUIDE.md)
 - Museum card: [docs/museum/cards/ancestors-neurons-dump-csv.md](../museum/cards/ancestors-neurons-dump-csv.md)
-- Workspace audit handoff: [docs/planning/2026-04-25-workspace-audit-drift-fixes-handoff.md](../planning/2026-04-25-workspace-audit-drift-fixes-handoff.md)
+- Workspace audit handoff: [docs/planning/2026-04-25-workspace-audit-drift-fixes-handoff.md](../archive/historical-snapshots/planning-handoffs/2026-04-25-workspace-audit-drift-fixes-handoff.md)
 - Active effects (target wire): [data/core/traits/active_effects.yaml:2734](../../data/core/traits/active_effects.yaml) (Path A start), [:3247](../../data/core/traits/active_effects.yaml) (Path B Wire start)
 - Glossary canonical: [data/core/traits/glossary.json](../../data/core/traits/glossary.json)
 - Generator script: [tools/py/ancestors_style_guide_proposal.py](../../tools/py/ancestors_style_guide_proposal.py)
