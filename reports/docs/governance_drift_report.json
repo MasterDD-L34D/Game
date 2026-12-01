@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:19:33+00:00",
+  "generated_at": "2026-12-01T19:05:15+00:00",
   "summary": {
     "total": 666,
     "errors": 0,
@@ -1497,13 +1497,13 @@
     {
       "level": "warning",
       "code": "frontmatter_registry_mismatch",
-      "path": "docs/archive/historical-snapshots/2026-04-05-sprint-handoffs/2026-05-09-fase1-2-handoff-next-session.md",
+      "path": "docs/archive/historical-snapshots/planning-handoffs/2026-05-09-fase1-2-handoff-next-session.md",
       "message": "Campo doc_status differente tra frontmatter (active) e registry (historical_ref)"
     },
     {
       "level": "warning",
       "code": "frontmatter_registry_mismatch",
-      "path": "docs/archive/historical-snapshots/2026-04-05-sprint-handoffs/2026-05-09-sera-k4-b-4task-handoff.md",
+      "path": "docs/archive/historical-snapshots/planning-handoffs/2026-05-09-sera-k4-b-4task-handoff.md",
       "message": "Campo doc_status differente tra frontmatter (active) e registry (historical_ref)"
     },
     {

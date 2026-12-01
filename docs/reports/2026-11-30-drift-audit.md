@@ -74,7 +74,7 @@ TKT owner-gated ancora aperti (per riferimento):
 
 ### HANDOFF_STALE (89 trovati — TRUNCATED a 50)
 
-Tutti i 89 file `docs/planning/*handoff*.md` hanno ultimo commit git 2026-07-10 (143 giorni > 45 gg soglia). **Auto-fix applicato**: archiviate 49 handoff con nome `2026-04-*` e `2026-05-*` (non referenziate in CLAUDE.md sprint pointer corrente) → `docs/archive/historical-snapshots/2026-04-05-sprint-handoffs/`.
+Tutti i 89 file `docs/planning/*handoff*.md` hanno ultimo commit git 2026-07-10 (143 giorni > 45 gg soglia). **Auto-fix applicato**: archiviate 49 handoff con nome `2026-04-*` e `2026-05-*` (non referenziate in CLAUDE.md sprint pointer corrente) → `docs/archive/historical-snapshots/planning-handoffs/`.
 
 Handoff **non archiviate** (referenziate in CLAUDE.md o post-giugno 2026, 40 file):
 
@@ -156,7 +156,7 @@ Governance tool (strict) → 0 errori bloccanti. 687 warning = principalmente `s
 
 | Fix | Dettaglio | Commit |
 |---|---|---|
-| `git mv` 49 handoff `2026-04-*/2026-05-*` → archive | Batch move handoff pre-giugno 2026 → `docs/archive/historical-snapshots/2026-04-05-sprint-handoffs/` | (vedi commit 2 in questo PR) |
+| `git mv` 49 handoff `2026-04-*/2026-05-*` → archive | Batch move handoff pre-giugno 2026 → `docs/archive/historical-snapshots/planning-handoffs/` | (vedi commit 2 in questo PR) |
 
 ---
 
