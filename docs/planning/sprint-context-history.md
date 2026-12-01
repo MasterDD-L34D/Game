@@ -74,7 +74,7 @@ tags: [sprint-context, history, archive, pillar, anti-drift]
 - 🟢 polish: `aggressive_commit_window` profile duplicate (deprecated flag)
 - 🟢 polish: `gravita` channel dead (remove o aggiungi 1 trait)
 
-**Handoff doc**: [`docs/archive/historical-snapshots/planning-handoffs/2026-05-20-parallel-cascade-multi-agent-handoff.md`](docs/archive/historical-snapshots/planning-handoffs/2026-05-20-parallel-cascade-multi-agent-handoff.md) (wave 1 baseline; wave 2-5 additions inline questa sezione + AA01 L-064/065/066/067)
+**Handoff doc**: [`docs/archive/historical-snapshots/planning-handoffs/2026-05-20-parallel-cascade-multi-agent-handoff.md`](../archive/historical-snapshots/planning-handoffs/2026-05-20-parallel-cascade-multi-agent-handoff.md) (wave 1 baseline; wave 2-5 additions inline questa sezione + AA01 L-064/065/066/067)
 
 **Resume trigger phrase canonical** (next session):
 
@@ -134,7 +134,7 @@ A6 pattern provato scalabile (4 readonly diagnostic endpoint cumulativo: starter
 - `sendCoopStateSnapshot` (`wsSession.js:997`) emette `world_tally` SENZA `connectedPlayerIds` per-socket join → field `connected_*` missing nel snapshot (vs broadcast post-vote consistente). Out-of-scope #2340/#2341 ma future improvement consistency.
 - BACKLOG.md conflict pattern cross-agent (Agent 2 stash → fresh main → resolve) — codify Future: agents committano BACKLOG closure su SEPARATE entry (no overlap line numbers)
 
-**Handoff doc**: [`docs/archive/historical-snapshots/planning-handoffs/2026-05-20-parallel-cascade-multi-agent-handoff.md`](docs/archive/historical-snapshots/planning-handoffs/2026-05-20-parallel-cascade-multi-agent-handoff.md) (wave 1 baseline; wave 2 additions inline questa sezione + AA01 L-064/065/066)
+**Handoff doc**: [`docs/archive/historical-snapshots/planning-handoffs/2026-05-20-parallel-cascade-multi-agent-handoff.md`](../archive/historical-snapshots/planning-handoffs/2026-05-20-parallel-cascade-multi-agent-handoff.md) (wave 1 baseline; wave 2 additions inline questa sezione + AA01 L-064/065/066)
 
 **Resume trigger phrase canonical** (next session):
 
@@ -631,7 +631,7 @@ OR
 
 ## 🎮 Sprint context (aggiornato: 2026-04-28 — Skiv Personal Sprint 4/4 goals shipped)
 
-**Sessione 2026-04-27/28 (Skiv personal wishlist autonomous)**: 4 goals canonical Skiv shipped end-to-end in singola sessione ~9h via 3-phase wave (G1+G2 parallel → G3 → G4). Plan canonical [`docs/archive/historical-snapshots/planning-handoffs/2026-04-27-skiv-personal-sprint-handoff.md`](docs/archive/historical-snapshots/planning-handoffs/2026-04-27-skiv-personal-sprint-handoff.md).
+**Sessione 2026-04-27/28 (Skiv personal wishlist autonomous)**: 4 goals canonical Skiv shipped end-to-end in singola sessione ~9h via 3-phase wave (G1+G2 parallel → G3 → G4). Plan canonical [`docs/archive/historical-snapshots/planning-handoffs/2026-04-27-skiv-personal-sprint-handoff.md`](../archive/historical-snapshots/planning-handoffs/2026-04-27-skiv-personal-sprint-handoff.md).
 
 **PR shipped main** (4):
 
