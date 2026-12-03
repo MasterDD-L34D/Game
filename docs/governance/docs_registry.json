@@ -14248,10 +14248,10 @@
     {
       "path": "docs/planning/2026-07-14-r1-trait-stub-authoring-istruttoria.md",
       "title": "Istruttoria R1 -- authoring 46 trait design-stub (grounding + gate + batch-plan)",
-      "doc_status": "draft",
+      "doc_status": "superseded",
       "doc_owner": "claude-code",
       "workstream": "dataset-pack",
-      "last_verified": "2026-07-14",
+      "last_verified": "2026-12-03",
       "source_of_truth": false,
       "language": "it-en",
       "review_cycle_days": 90
