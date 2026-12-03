@@ -14233,6 +14233,61 @@
       "source_of_truth": false,
       "language": "it",
       "review_cycle_days": 90
+    },
+    {
+      "path": "docs/ops/backend-components-inventory.md",
+      "title": "Backend \"Idea Engine\" -- inventario componenti + stato runtime",
+      "doc_status": "active",
+      "doc_owner": "platform-docs",
+      "workstream": "ops-qa",
+      "last_verified": "2026-06-28",
+      "source_of_truth": false,
+      "language": "it-en",
+      "review_cycle_days": 90
+    },
+    {
+      "path": "docs/planning/2026-07-14-r1-trait-stub-authoring-istruttoria.md",
+      "title": "Istruttoria R1 -- authoring 46 trait design-stub (grounding + gate + batch-plan)",
+      "doc_status": "draft",
+      "doc_owner": "claude-code",
+      "workstream": "dataset-pack",
+      "last_verified": "2026-07-14",
+      "source_of_truth": false,
+      "language": "it-en",
+      "review_cycle_days": 90
+    },
+    {
+      "path": "docs/planning/2026-07-14-r1-v2-trait-stub-authoring-corrected.md",
+      "title": "Istruttoria R1-v2 -- trait design-stub authoring (CORRECTED workflow, supersedes v1)",
+      "doc_status": "draft",
+      "doc_owner": "claude-code",
+      "workstream": "dataset-pack",
+      "last_verified": "2026-07-14",
+      "source_of_truth": false,
+      "language": "it-en",
+      "review_cycle_days": 90
+    },
+    {
+      "path": "docs/superpowers/specs/2026-07-04-ai-los-repositioning-design.md",
+      "title": "AI LOS-repositioning: passo per riaprire la linea di vista (flag-dormant) -- design spec",
+      "doc_status": "draft",
+      "doc_owner": "master-dd",
+      "workstream": "combat",
+      "last_verified": "2026-07-04",
+      "source_of_truth": false,
+      "language": "it",
+      "review_cycle_days": 90
+    },
+    {
+      "path": "reports/asset_sourcing_audit_2026-04-18.md",
+      "title": "Asset Sourcing Audit — 2026-04-18 (verify Retro Diffusion ToS)",
+      "doc_status": "active",
+      "doc_owner": "master-dd",
+      "workstream": "ops-qa",
+      "last_verified": "2026-04-18",
+      "source_of_truth": false,
+      "language": "it",
+      "review_cycle_days": 90
     }
   ]
 }
