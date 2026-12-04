@@ -139,6 +139,9 @@ sezione: erano 59, e la descrizione del receipt era sbagliata.)_
   del livello 2**. Vanno ricondotti al modello degli eventi (L4), non cancellati.
   _(Sono 11 sul main misurato, non 7.)_
 - Catalogo onesto: **42 specie** sul main _(non 46)_; **52 dopo il recupero di `rovine_planari`**.
+  _Intersezione precisa (biomi + ruolo trofico + >=1 tratto): **42** file sul main, di cui **5** con
+  `role_trofico: evento_ecologico` (**37** senza). Il 42 li include: la decisione non cambia, gli eventi
+  restano ricondotti al L4 (vedi sopra). Dopo il recupero: 52 (di cui 6 eventi, 46 senza)._
 
 ## Decisione 6 — I guard (perche' non ricresca)
 
@@ -359,11 +362,14 @@ recupero per `atollo_obsidiana`. Il suo ecosystem nomina 3 specie (`anguis-magne
 La Decisione 7 misura l'overload su `env_traits.json` (le regole) e su `biomes.yaml` (il campo).
 Ne manca uno: **`environment_affinity.biome_class` dentro i file specie**.
 
-Misurato: **0 su 16** valori distinti usano la famiglia ecologica. Sono **tutti** identita' di
+Misurato: **0 su 14** valori distinti sul main (**15** dopo il recupero: `rovine_planari` ne aggiunge uno) usano la famiglia ecologica. Sono **tutti** identita' di
 bioma -- la stessa identica patologia, in un posto che l'ADR non nomina.
 
 Peggio: **21 specie ci portano dentro i 4 alias fabbricati** che la Decisione 4 vuole cancellare.
 E non sono specie qualsiasi: sono **tutte e sole quelle dei 4 biomi profondi del nucleo**.
+Precisazione: i **21** file sono quelli delle cartelle dei 4 biomi profondi; i file che portano un alias in
+`environment_affinity.biome_class` sono **24**, perche' 3 stanno nelle cartelle omonime degli alias
+(`abisso_vulcanico` 2, `foresta_miceliale` 1). Valori: `abisso_vulcanico` 7 file, `foresta_miceliale` 5.
 
 | alias fabbricato            | usato da                           | specie |
 | --------------------------- | ---------------------------------- | ------ |
@@ -475,7 +481,7 @@ Misurato sul `main` pre-recupero, applicando la Decisione 5 **come e' scritta**
 
 | l'ADR dice                                         | misurato                     |
 | -------------------------------------------------- | ---------------------------- |
-| catalogo onesto: **46 specie**                     | **42**                       |
+| catalogo onesto: **46 specie**                     | **42** (37 senza i 5 eventi) |
 | **59** file non-specie                             | **63**                       |
 | **7** con `role_trofico: evento_ecologico`         | **11**                       |
 | i 52 stub hanno `receipt.source: coverage_autogen` | **falso: non hanno receipt** |
