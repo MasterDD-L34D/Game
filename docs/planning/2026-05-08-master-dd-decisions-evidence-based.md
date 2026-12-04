@@ -9,7 +9,7 @@ language: it
 review_cycle_days: 180
 related:
   - OPEN_DECISIONS.md
-  - docs/planning/2026-05-07-phase-a-handoff-next-session.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-05-07-phase-a-handoff-next-session.md
   - docs/adr/ADR-2026-05-05-cutover-godot-v2-fase-3-formal.md
   - docs/museum/MUSEUM.md
 tags: [decisions, evidence, player-friendly, phase-a, master-dd]
@@ -345,6 +345,6 @@ Q-1+Q-2+Q-4 = automatic hard gate (post-Phase-B-trigger).
 
 - [OPEN_DECISIONS.md](../../OPEN_DECISIONS.md) — full canonical entry OD-017→OD-021
 - [BACKLOG.md](../../BACKLOG.md) — Phase A Day 2/7 monitoring section
-- [docs/planning/2026-05-07-phase-a-handoff-next-session.md](2026-05-07-phase-a-handoff-next-session.md) — handoff parent
+- [docs/archive/historical-snapshots/planning-handoffs/2026-05-07-phase-a-handoff-next-session.md](../archive/historical-snapshots/planning-handoffs/2026-05-07-phase-a-handoff-next-session.md) — handoff parent
 - [docs/museum/MUSEUM.md](../museum/MUSEUM.md) — top relevance card index
 - [ADR-2026-05-05](../adr/ADR-2026-05-05-cutover-godot-v2-fase-3-formal.md) §5 — Phase B trigger contract canonical

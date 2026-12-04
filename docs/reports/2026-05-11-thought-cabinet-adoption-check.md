@@ -100,4 +100,4 @@ Rationale: la promozione 🟢 def nel sprint handoff era condizionata all'adopti
 
 ---
 
-*Ref*: Sprint 6 handoff [`docs/planning/2026-04-27-sprint-6-thought-cabinet-handoff.md`](../planning/2026-04-27-sprint-6-thought-cabinet-handoff.md) · PR [#1966](https://github.com/MasterDD-L34D/Game/pull/1966) · stato-arte [§B.1.8](2026-04-27-stato-arte-completo-vertical-slice.md) · MBTI/Ennea audit [`2026-05-06-mbti-ennea-audit.md`](2026-05-06-mbti-ennea-audit.md).
+*Ref*: Sprint 6 handoff [`docs/planning/2026-04-27-sprint-6-thought-cabinet-handoff.md`](../archive/historical-snapshots/planning-handoffs/2026-04-27-sprint-6-thought-cabinet-handoff.md) · PR [#1966](https://github.com/MasterDD-L34D/Game/pull/1966) · stato-arte [§B.1.8](2026-04-27-stato-arte-completo-vertical-slice.md) · MBTI/Ennea audit [`2026-05-06-mbti-ennea-audit.md`](2026-05-06-mbti-ennea-audit.md).

@@ -8,7 +8,7 @@ priority: high
 related:
   - docs/mission-console/
   - docs/adr/ADR-2026-04-14-dashboard-scaffold-vs-mission-console.md
-  - docs/planning/2026-05-10-tkt-bond-hud-surface-frontend-handoff.md
+  - docs/archive/historical-snapshots/planning-handoffs/2026-05-10-tkt-bond-hud-surface-frontend-handoff.md
   - BACKLOG.md TKT-BOND-HUD-SURFACE
 ---
 
@@ -125,5 +125,5 @@ Nessun separate external repo — Mission Console era SEMPRE in `webapp/` di que
 ## Cross-ref
 
 - Original ADR (partially superseded): [ADR-2026-04-14](docs/adr/ADR-2026-04-14-dashboard-scaffold-vs-mission-console.md)
-- Frontend handoff: [TKT-BOND-HUD-SURFACE handoff](docs/planning/2026-05-10-tkt-bond-hud-surface-frontend-handoff.md)
+- Frontend handoff: [TKT-BOND-HUD-SURFACE handoff](../archive/historical-snapshots/planning-handoffs/2026-05-10-tkt-bond-hud-surface-frontend-handoff.md)
 - BACKLOG TKT-BOND-HUD-SURFACE entry

@@ -1,11 +1,12 @@
 ---
 title: 'Istruttoria R1 -- authoring 46 trait design-stub (grounding + gate + batch-plan)'
 date: 2026-07-14
-doc_status: draft
+doc_status: superseded
 doc_owner: claude-code
 workstream: dataset-pack
-last_verified: '2026-07-14'
+last_verified: '2026-12-03'
 source_of_truth: false
+superseded_by: docs/planning/2026-07-14-r1-v2-trait-stub-authoring-corrected.md
 review_cycle_days: 90
 language: it-en
 tags:

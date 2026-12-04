@@ -461,13 +461,13 @@ OR (post first nightly run pass):
 
 OR (Phase A Day 5/7 monitoring continua):
 
-> _"leggi COMPACT_CONTEXT.md v32 + docs/planning/2026-05-07-phase-a-handoff-next-session.md + docs/planning/2026-05-08-sprint-q-kickoff-coordination.md. Phase A Day 5/7 monitoring 2026-05-11 (synthetic iter3 trigger OD-021) + verifica master-dd Phase B verdict + OD-022 explicit verdict."_
+> _"leggi COMPACT_CONTEXT.md v32 + docs/archive/historical-snapshots/planning-handoffs/2026-05-07-phase-a-handoff-next-session.md + docs/planning/2026-05-08-sprint-q-kickoff-coordination.md. Phase A Day 5/7 monitoring 2026-05-11 (synthetic iter3 trigger OD-021) + verifica master-dd Phase B verdict + OD-022 explicit verdict."_
 
 OR (post 7gg grace 2026-05-14):
 
 > _"Phase B ACCEPTED → Sprint Q+ kickoff bundle (Q-1→Q-12 + OD-022 step 3+4 ~19-23h). Eseguire ADR-2026-05-05 §6 archive + sprint-q-kickoff-coordination.md trigger sequence."_
 
-Handoff doc canonical: [`docs/planning/2026-05-07-phase-a-handoff-next-session.md`](docs/planning/2026-05-07-phase-a-handoff-next-session.md)
+Handoff doc canonical: [`docs/archive/historical-snapshots/planning-handoffs/2026-05-07-phase-a-handoff-next-session.md`](docs/archive/historical-snapshots/planning-handoffs/2026-05-07-phase-a-handoff-next-session.md)
 
 OR (post 7gg grace 2026-05-14):
 
@@ -475,7 +475,7 @@ OR (post 7gg grace 2026-05-14):
 
 ## ⚡ TL;DR sessione 2026-05-09 sera K4 Approach B + 4 task autonomous closure
 
-**Trigger**: user resume "leggi `docs/planning/2026-05-09-fase1-2-handoff-next-session.md`, esegui Option A K4 Approach B commit-window" → escalation "3+5+esegui FASE 1 T1.3" → grant esplicito `.github/workflows/` "si facciamo subito".
+**Trigger**: user resume "leggi `docs/archive/historical-snapshots/planning-handoffs/2026-05-09-fase1-2-handoff-next-session.md`, esegui Option A K4 Approach B commit-window" → escalation "3+5+esegui FASE 1 T1.3" → grant esplicito `.github/workflows/` "si facciamo subito".
 
 **4 PR Game/ shipped main 2026-05-09 sera**:
 
@@ -666,7 +666,7 @@ OR (post 7gg grace 2026-05-14):
 
 **Auto-merge L3 cumulative session 2026-05-07**: 6 PR Claude-shipped autonomous (sera 4 + Day 2 cascade 2). ~4-5x speedup confirmed.
 
-**Resume**: see canonical handoff `docs/planning/2026-05-07-phase-a-handoff-next-session.md`.
+**Resume**: see canonical handoff `docs/archive/historical-snapshots/planning-handoffs/2026-05-07-phase-a-handoff-next-session.md`.
 
 ---
 
@@ -691,7 +691,7 @@ OR (post 7gg grace 2026-05-14):
 
 **Phase A monitoring Day 1/7**: Godot v2 main CI hygiene blocker resolved (#209 unblocks 5 consecutive lint failures post-#205). Day 2-7 grace continua.
 
-**Resume**: see canonical handoff `docs/planning/2026-05-07-phase-a-handoff-next-session.md`.
+**Resume**: see canonical handoff `docs/archive/historical-snapshots/planning-handoffs/2026-05-07-phase-a-handoff-next-session.md`.
 
 ---
 
@@ -1310,7 +1310,7 @@ Total Fase 1 effort: ~5-5.5 settimane.
 
 ## Prossimi 3 passi
 
-1. **Read handoff doc** (`docs/planning/2026-04-25-illuminator-orchestra-handoff.md`) — 90s onboarding alla orchestra agent + workflow validato 6×.
+1. **Read handoff doc** (`docs/archive/historical-snapshots/planning-handoffs/2026-04-25-illuminator-orchestra-handoff.md`) — 90s onboarding alla orchestra agent + workflow validato 6×.
 2. **Pick P0 residual or new domain** — usa illuminator agent invocation in `--mode audit` per scope, poi runtime apply separato.
 3. **Playtest AI-driven canonico** P5 (multi-policy N=40, `docs/process/CANONICAL-AI-PLAYTEST.md`) — gate riproducibile, NON bloccante umano. TKT-M11B-06 playtest live 4-amici = conferma OPZIONALE (declassato 2026-05-29, flip). `playtest-analyzer` agent processa JSONL se/quando ci sono dati human.
 
