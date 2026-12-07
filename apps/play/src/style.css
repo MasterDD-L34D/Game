@@ -1553,6 +1553,13 @@ canvas#grid:hover {
 .codex-specie-title {
   font-size: 1.15em;
 }
+.codex-specie-portrait {
+  display: block;
+  width: min(100%, 380px);
+  height: auto;
+  margin: 0 auto;
+  border-radius: 6px;
+}
 .codex-specie-en {
   font-size: 0.85em;
   opacity: 0.7;
