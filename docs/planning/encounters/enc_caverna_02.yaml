@@ -41,7 +41,12 @@ waves:
     units:
       - species: bracconieri_echomantici
         species_id: anguis_magnetica
-        count: 2
+        count: 1
+        tier: base
+        ai_profile: aggressive
+      # Encounter-only enemy until it has a canonical recruitable species.
+      - species: Ferrospora
+        count: 1
         tier: base
         ai_profile: aggressive
       - species: cartografi_subsonici

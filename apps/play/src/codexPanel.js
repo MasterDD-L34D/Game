@@ -359,6 +359,18 @@ function escHtml(s) {
 let _specieSelectedId = null;
 const _skivLastDraw = {}; // entry_id -> last drawn index (no-repeat)
 
+// Illustration from the encounter, outside the A.L.I.E.N.A. discovery ledger.
+const FERROSPORA_FIELD_CARD = {
+  id: 'field-ferrospora',
+  display_name_it: 'Ferrospora',
+  subtitle_it: 'Scheda illustrata · Eco nella Caverna',
+  _unlocked: true,
+};
+const FERROSPORA_PORTRAIT = new URL(
+  '../../../assets/creatures/field/ferrospora.webp',
+  import.meta.url,
+).href;
+
 function renderSpecieTab(el) {
   if (_specieSelectedId) renderSpecieDetail(el, _specieSelectedId);
   else renderSpecieList(el);
@@ -377,10 +389,6 @@ function renderSpecieList(el) {
         return;
       }
       const entries = Array.isArray(r.data?.entries) ? r.data.entries : [];
-      if (!entries.length) {
-        el.innerHTML = `<p class="codex-intro">Nessuna specie nel bestiario.</p>`;
-        return;
-      }
       const withState = entries.map((e) => ({ ...e, _unlocked: isCodexEntryUnlocked(e.id) }));
       const unlockedCount = withState.filter((e) => e._unlocked).length;
       // Sorted: unlocked first, then locked — each alphabetical by display name.
@@ -394,7 +402,7 @@ function renderSpecieList(el) {
           Le specie ███████ si rivelano incontrandole sul campo.
         </p>
         <ul class="codex-specie-list">
-          ${withState.map((e) => renderSpecieRow(e)).join('')}
+          ${[FERROSPORA_FIELD_CARD, ...withState].map(renderSpecieRow).join('')}
         </ul>`;
       el.querySelectorAll('.codex-specie-row.unlocked').forEach((row) => {
         const open = () => {
@@ -450,8 +458,11 @@ function _renderSpecieError(el, msg) {
 
 function renderSpecieDetail(el, id) {
   el.innerHTML = `<p class="codex-intro">Caricamento...</p>`;
-  api
-    .codexEntry(id)
+  const isFieldCard = id === FERROSPORA_FIELD_CARD.id;
+  const detail = isFieldCard
+    ? Promise.resolve({ ok: true, data: { entry: FERROSPORA_FIELD_CARD } })
+    : api.codexEntry(id);
+  detail
     .then((r) => {
       if (!r.ok || !r.data?.entry) {
         _renderSpecieError(el, 'Specie non trovata.');
@@ -467,6 +478,10 @@ function renderSpecieDetail(el, id) {
       const descriptorBadge = descriptor
         ? `<span class="codex-presence-badge">${escHtml(descriptor)}</span>`
         : '';
+      const portrait = isFieldCard
+        ? `<img class="codex-specie-portrait" src="${escHtml(FERROSPORA_PORTRAIT)}"
+            alt="Ferrospora con cappelli turchesi e occhi azzurri" width="1024" height="1024">`
+        : '';
       el.innerHTML = `
         <div class="codex-actions-row">
           <button class="codex-btn" id="codex-specie-back">← Bestiario</button>
@@ -478,6 +493,7 @@ function renderSpecieDetail(el, id) {
             ${descriptorBadge}
             <div class="codex-specie-subtitle">${escHtml(entry.subtitle_it || '')}</div>
           </div>
+          ${portrait}
           ${sections}
           ${renderSkivFooter(entry)}
         </div>`;
