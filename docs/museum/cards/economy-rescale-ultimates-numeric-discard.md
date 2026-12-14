@@ -82,7 +82,7 @@ numerici. Solo il **rescale degli ultimate** e' rinviato.
 ## Related
 
 - Spec/verdetto: `docs/superpowers/specs/2026-06-02-economy-cost-gate-pp-pt-followup.md` (§Rescale verdetto)
-- Handoff (proposta originale): `docs/planning/2026-06-02-h2-economy-handoff.md` §2
+- Handoff (proposta originale): `docs/archive/historical-snapshots/planning-handoffs/2026-06-02-h2-economy-handoff.md` §2
 - SoT economia: `docs/core/26-ECONOMY_CANONICAL.md` (§PP "Ultimate = consume all" / §SG)
 - Lezione: currency-gate (leggi il SoT COMPLETO prima di chiamare una cosa "balance-pending") —
   anti-pattern #19 applicato al handoff stesso (come gia per PP/PT earn-curve)

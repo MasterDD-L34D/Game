@@ -35,7 +35,7 @@ language: it
 |---|---|---|
 | `CLAUDE.md` sprint pointer | 2026-07-04 | **149 giorni** |
 
-Sprint context punta a `docs/planning/2026-07-04-tkt-p6-ap3-closure-handoff.md` (TKT-P6-AP3 CHIUSO). Nessun nuovo sprint registrato da luglio 2026.
+Sprint context punta a `docs/archive/historical-snapshots/planning-handoffs/2026-07-04-tkt-p6-ap3-closure-handoff.md` (TKT-P6-AP3 CHIUSO). Nessun nuovo sprint registrato da luglio 2026.
 
 **Azione suggerita**: master-dd aggiorna il pointer con l'eventuale sprint attivo o conferma repo in pausa.
 

@@ -156,4 +156,4 @@ Preliminary lean: **skill-tier sweep** -- it turns the masking risk into an expl
 - Close-out X1: `docs/planning/2026-06-29-closeout-master-plan.md` (X1 / nuance note sez.1).
 - Build-spec W5: `docs/planning/2026-06-30-form-pulse-trait-v2-flip-readiness-build-spec.md` sec.W5.
 - Stale premise source: `docs/planning/2026-06-24-aa01-form-pulse-trait-v2-encounter-offset.md` sez.4.
-- Entry handoff: `docs/planning/2026-07-01-session-handoff-grilling-value-picks-drained.md`.
+- Entry handoff: `docs/archive/historical-snapshots/planning-handoffs/2026-07-01-session-handoff-grilling-value-picks-drained.md`.

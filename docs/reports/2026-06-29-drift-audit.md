@@ -50,7 +50,7 @@ Docs con frontmatter governato assenti da `docs/governance/docs_registry.json`. 
 |---|---|
 | `docs/planning/2026-06-22-missing-kit-traits-proposal.md` | planning |
 | `docs/planning/2026-06-22-retired-creatures-salvage-proposal.md` | planning |
-| `docs/planning/2026-06-22-session-handoff.md` | planning |
+| `docs/archive/historical-snapshots/planning-handoffs/2026-06-22-session-handoff.md` | planning |
 | `docs/planning/2026-06-22-tkt-p6-b-reground-correction.md` | planning |
 | `docs/planning/2026-06-22-tkt-p6-b-resolution-status.md` | planning |
 | `docs/planning/2026-06-22-tkt-p6-trait-orphan-design-b-istruttoria.md` | planning |

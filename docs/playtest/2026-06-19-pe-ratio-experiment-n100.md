@@ -114,7 +114,7 @@ proposed pressure band `[0.236, 0.815]` is DROPPED -- NOT ratified, NOT written 
 manifest. The `attach_composite_terms` wiring (#2867) + the badlands/foresta
 instrumentation (#2869) stay (the composite is still computable); only the PE SOURCE
 changes. Execution plan (calib-session, single-owner) =
-`docs/planning/2026-06-20-pe-ratio-contestedness-switch-handoff.md`: add turns-to-resolve
+`docs/archive/historical-snapshots/planning-handoffs/2026-06-20-pe-ratio-contestedness-switch-handoff.md`: add turns-to-resolve
 
 - dmg_taken candidates, re-run the orthogonality experiment, derive + (master-dd) ratify a
   band off contestedness, then flip P4/P5. If contestedness is ALSO materially collinear

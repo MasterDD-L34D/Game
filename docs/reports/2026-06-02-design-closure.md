@@ -200,7 +200,7 @@ l'outcome corretto**, non incompletezza.
 ## Provenienza
 
 - Goal: `docs/planning/2026-06-02-design-closure-goal.md` + handoff
-  `docs/planning/2026-06-02-goal-master-session-handoff.md`.
+  `docs/archive/historical-snapshots/planning-handoffs/2026-06-02-goal-master-session-handoff.md`.
 - Verify-first cross-check: `git log origin/main -S <simbolo>` su filterReinforcementPool / getEcosystem
   / i 7 Cat F tag; suite `node --test tests/progression/*.test.js` = 157/157.
 - Worktree isolato `C:/dev/_gamewt-designclosure` off origin/main `253c4686` (mai il main checkout

@@ -10,7 +10,7 @@ source_of_truth: false
 language: en
 review_cycle_days: 30
 tags: [evo-tactics, calibration, pe-ratio, contestedness, orthogonality, n100, composite]
-related: docs/planning/2026-06-20-pe-ratio-contestedness-switch-handoff.md
+related: docs/archive/historical-snapshots/planning-handoffs/2026-06-20-pe-ratio-contestedness-switch-handoff.md
 ---
 
 # PE_ratio contestedness orthogonality (N=100)

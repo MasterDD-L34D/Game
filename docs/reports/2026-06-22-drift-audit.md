@@ -86,10 +86,10 @@ Documenti con frontmatter `doc_status` assenti dal registry — tutti creati a g
 | File |
 |------|
 | `docs/ops/2026-06-20-prod-backend-task-resilience.md` |
-| `docs/planning/2026-06-18-session-handoff.md` |
+| `docs/archive/historical-snapshots/planning-handoffs/2026-06-18-session-handoff.md` |
 | `docs/planning/2026-06-18-taxonomy-reconciliation-plan.md` |
-| `docs/planning/2026-06-20-pe-ratio-contestedness-switch-handoff.md` |
-| `docs/planning/2026-06-20-session-handoff.md` |
+| `docs/archive/historical-snapshots/planning-handoffs/2026-06-20-pe-ratio-contestedness-switch-handoff.md` |
+| `docs/archive/historical-snapshots/planning-handoffs/2026-06-20-session-handoff.md` |
 | `docs/playtest/2026-06-19-pe-ratio-experiment-n100.md` |
 | `docs/reports/2026-06-18-session-audit.md` |
 | `docs/reports/2026-06-19-spec-k-01-device-authority-surface-audit.md` |
