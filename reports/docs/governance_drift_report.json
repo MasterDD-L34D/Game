@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T19:07:49+00:00",
+  "generated_at": "2026-12-14T07:14:14+00:00",
   "summary": {
-    "total": 662,
+    "total": 718,
     "errors": 0,
-    "warnings": 662
+    "warnings": 718
   },
   "issues": [
     {
@@ -93,14 +93,50 @@
     {
       "level": "warning",
       "code": "stale_document",
+      "path": "docs/adr/ADR-2025-11-18-cli-rollout.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-04"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/adr/ADR-2025-11-refactor-cli.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-04"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/adr/ADR-2025-12-07-generation-orchestrator.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-04"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
       "path": "docs/adr/ADR-2026-04-14-game-database-topology.md",
       "message": "Documento stale: revisione scaduta il 2026-10-11"
     },
     {
       "level": "warning",
       "code": "stale_document",
+      "path": "docs/adr/ADR-2026-04-15-round-based-combat-model.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/adr/ADR-2026-04-16-ai-architecture-utility.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-04"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
       "path": "docs/adr/ADR-2026-04-16-grid-type-hex-axial.md",
       "message": "Documento stale: revisione scaduta il 2026-10-13"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/adr/ADR-2026-04-16-session-engine-round-migration.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
     },
     {
       "level": "warning",
@@ -147,14 +183,38 @@
     {
       "level": "warning",
       "code": "stale_document",
+      "path": "docs/adr/ADR-2026-04-19-kill-python-rules-engine.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-04"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/adr/ADR-2026-04-19-reinforcement-spawn-engine.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-04"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
       "path": "docs/adr/ADR-2026-04-19-resistance-convention.md",
       "message": "Documento stale: revisione scaduta il 2026-10-16"
     },
     {
       "level": "warning",
       "code": "stale_document",
+      "path": "docs/adr/ADR-2026-04-20-damage-scaling-curves.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-04"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
       "path": "docs/adr/ADR-2026-04-20-m11-jackbox-phase-a.md",
       "message": "Documento stale: revisione scaduta il 2026-10-17"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/adr/ADR-2026-04-20-objective-parametrizzato.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-04"
     },
     {
       "level": "warning",
@@ -171,8 +231,32 @@
     {
       "level": "warning",
       "code": "stale_document",
+      "path": "docs/adr/ADR-2026-04-21b-onboarding-narrative-60s.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/adr/ADR-2026-04-21c-trait-environmental-costs.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
       "path": "docs/adr/ADR-2026-04-23-m12-phase-a-form-evolution.md",
       "message": "Documento stale: revisione scaduta il 2026-10-20"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/adr/ADR-2026-04-24-p3-character-progression.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-04"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/adr/ADR-2026-04-24-p6-hardcore-timeout.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-04"
     },
     {
       "level": "warning",
@@ -231,6 +315,12 @@
     {
       "level": "warning",
       "code": "stale_document",
+      "path": "docs/adr/ADR-2026-04-27-pilastri-canonical-6.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-04"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
       "path": "docs/adr/ADR-2026-04-27-skiv-portable-companion-crossbreeding.md",
       "message": "Documento stale: revisione scaduta il 2026-10-24"
     },
@@ -255,8 +345,20 @@
     {
       "level": "warning",
       "code": "stale_document",
+      "path": "docs/adr/ADR-2026-04-29-pivot-godot-immediate.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
       "path": "docs/adr/ADR-2026-04-30-pillar-promotion-criteria.md",
       "message": "Documento stale: revisione scaduta il 2026-10-27"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/adr/ADR-2026-05-02-species-ecology-schema.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-07"
     },
     {
       "level": "warning",
@@ -309,8 +411,32 @@
     {
       "level": "warning",
       "code": "stale_document",
+      "path": "docs/adr/ADR-2026-05-30-coop-server-authoritative-combat.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-04"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
       "path": "docs/adr/ADR-2026-05-31-meta-network-arc-conditions-schema.md",
       "message": "Documento stale: revisione scaduta il 2026-11-27"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/adr/ADR-2026-06-07-device-authority-tv-mirror-canon.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-04"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/adr/ADR-2026-06-08-i18n-unify-data-i18n.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-05"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/adr/ADR-2026-06-08-onboarding-per-creature-trait.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-05"
     },
     {
       "level": "warning",
@@ -371,6 +497,12 @@
       "code": "stale_document",
       "path": "docs/appendici/sandbox/README.md",
       "message": "Documento stale: revisione scaduta il 2026-09-18"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/architecture/ai-policy-engine.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
     },
     {
       "level": "warning",
@@ -525,6 +657,96 @@
     {
       "level": "warning",
       "code": "stale_document",
+      "path": "docs/combat/README.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/combat/action-types-guide.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/combat/combat-canon.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/combat/data-flow.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/combat/determinism.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/combat/resolver-api.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/combat/round-loop.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/combat/status-effects-guide.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/combat/testing.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/combat/trait-mechanics-guide.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/combat/trait-trade-offs.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/combat/worker-bridge.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/core/00-GDD_MASTER.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/core/00-SOURCE-OF-TRUTH.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/core/00B-CANONICAL_PROMOTION_MATRIX.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
       "path": "docs/core/00C-WHERE_TO_USE_WHAT.md",
       "message": "Documento stale: revisione scaduta il 2026-11-02"
     },
@@ -537,8 +759,44 @@
     {
       "level": "warning",
       "code": "stale_document",
+      "path": "docs/core/00E-NAMING_STYLEGUIDE.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/core/00F-ART_AUDIO_BUSINESS.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/core/01-VISIONE.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-04"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/core/02-PILASTRI.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
       "path": "docs/core/03-LOOP.md",
       "message": "Documento stale: revisione scaduta il 2026-11-02"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/core/10-SISTEMA_TATTICO.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-04"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/core/11-REGOLE_D20_TV.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
     },
     {
       "level": "warning",
@@ -555,14 +813,44 @@
     {
       "level": "warning",
       "code": "stale_document",
+      "path": "docs/core/22-FORME_BASE_16.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-04"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/core/24-TELEMETRIA_VC.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-04"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/core/25-REGOLE_SBLOCCO_PE.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-04"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
       "path": "docs/core/26-ECONOMY_CANONICAL.md",
       "message": "Documento stale: revisione scaduta il 2026-10-17"
     },
     {
       "level": "warning",
       "code": "stale_document",
+      "path": "docs/core/27-MATING_NIDO.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-04"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
       "path": "docs/core/28-NPC_BIOMI_SPAWN.md",
       "message": "Documento stale: revisione scaduta il 2026-11-02"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/core/30-UI_TV_IDENTITA.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-04"
     },
     {
       "level": "warning",
@@ -591,6 +879,18 @@
     {
       "level": "warning",
       "code": "stale_document",
+      "path": "docs/core/51-ONBOARDING-60S.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-05"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/core/90-FINAL-DESIGN-FREEZE.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
       "path": "docs/core/DesignDoc-Overview.md",
       "message": "Documento stale: revisione scaduta il 2026-10-24"
     },
@@ -599,6 +899,18 @@
       "code": "stale_document",
       "path": "docs/core/Guida_Evo_Tactics_Pack_v2.md",
       "message": "Documento stale: revisione scaduta il 2026-11-02"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/core/Mating-Reclutamento-Nido.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-04"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/core/PI-Pacchetti-Forme.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-04"
     },
     {
       "level": "warning",
@@ -813,6 +1125,12 @@
     {
       "level": "warning",
       "code": "stale_document",
+      "path": "docs/governance/GLOSSARY.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
       "path": "docs/governance/Q-001-DECISIONS-LOG.md",
       "message": "Documento stale: revisione scaduta il 2026-10-14"
     },
@@ -821,6 +1139,36 @@
       "code": "stale_document",
       "path": "docs/governance/QUARANTINE.md",
       "message": "Documento stale: revisione scaduta il 2026-10-14"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/governance/README.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/governance/legacy_index_mapping.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/governance/master_realign_plan.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/governance/required_checks_rollout.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/governance/workstream_matrix.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
     },
     {
       "level": "warning",
@@ -879,6 +1227,12 @@
     {
       "level": "warning",
       "code": "stale_document",
+      "path": "docs/guide/games-source-index.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
       "path": "docs/guide/git-setup.md",
       "message": "Documento stale: revisione scaduta il 2026-07-20"
     },
@@ -911,6 +1265,54 @@
       "code": "stale_document",
       "path": "docs/guide/templates/obsidian_template.md",
       "message": "Documento stale: revisione scaduta il 2026-07-21"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/hubs/README.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/hubs/atlas.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/hubs/backend.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/hubs/combat.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/hubs/dataset-pack.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/hubs/flow.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/hubs/incoming.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/hubs/ops-qa.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
     },
     {
       "level": "warning",
@@ -1437,6 +1839,12 @@
     {
       "level": "warning",
       "code": "stale_document",
+      "path": "docs/planning/2026-04-29-master-execution-plan-v3.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
       "path": "docs/planning/2026-04-29-sprint-n7-failure-model-parity-spec.md",
       "message": "Documento stale: revisione scaduta il 2026-09-18"
     },
@@ -1481,6 +1889,12 @@
       "code": "stale_document",
       "path": "docs/planning/2026-05-07-plan-v3-3-drift-sync-pq-formalization.md",
       "message": "Documento stale: revisione scaduta il 2026-09-18"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/planning/2026-05-08-master-dd-decisions-evidence-based.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
     },
     {
       "level": "warning",
@@ -1581,25 +1995,7 @@
     {
       "level": "warning",
       "code": "stale_document",
-      "path": "docs/planning/2026-06-01-goal-coordinator-session-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-08-30"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-06-01-master-goal-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-08-30"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
       "path": "docs/planning/2026-06-02-design-closure-goal.md",
-      "message": "Documento stale: revisione scaduta il 2026-08-31"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-06-02-full-loop-build-handoff.md",
       "message": "Documento stale: revisione scaduta il 2026-08-31"
     },
     {
@@ -1611,32 +2007,8 @@
     {
       "level": "warning",
       "code": "stale_document",
-      "path": "docs/planning/2026-06-02-full-loop-fase2-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-08-31"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
       "path": "docs/planning/2026-06-02-gapc-fase3-4-build-vs-gate.md",
       "message": "Documento stale: revisione scaduta il 2026-08-31"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-06-02-h2-economy-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-08-31"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-06-04-option-c-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-02"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-06-04-session-handoff-optionc-flip.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-02"
     },
     {
       "level": "warning",
@@ -1707,62 +2079,8 @@
     {
       "level": "warning",
       "code": "stale_document",
-      "path": "docs/planning/2026-06-09-lenovo-handoff-item2-item3.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-07"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-06-09-maintenance-hygiene-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-07"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-06-09-reconstruction-residuals-closure-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-07"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-06-10-mega-session-closure-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-08"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-06-14-issue-2746-coop-ws-closure-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-12"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-06-16-session-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-14"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
       "path": "docs/planning/2026-06-17-post-item1-coordinated-plan.md",
       "message": "Documento stale: revisione scaduta il 2026-09-15"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-06-17-session-handoff-continuation.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-15"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-06-17-session-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-15"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-06-18-session-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-07-18"
     },
     {
       "level": "warning",
@@ -1775,18 +2093,6 @@
       "code": "stale_document",
       "path": "docs/planning/2026-06-18-taxonomy-reconciliation-plan.md",
       "message": "Documento stale: revisione scaduta il 2026-07-22"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-06-20-pe-ratio-contestedness-switch-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-07-20"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-06-20-session-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-07-04"
     },
     {
       "level": "warning",
@@ -1829,12 +2135,6 @@
       "code": "stale_document",
       "path": "docs/planning/2026-06-22-retired-creatures-salvage-proposal.md",
       "message": "Documento stale: revisione scaduta il 2026-09-21"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-06-22-session-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-20"
     },
     {
       "level": "warning",
@@ -1899,12 +2199,6 @@
     {
       "level": "warning",
       "code": "stale_document",
-      "path": "docs/planning/2026-06-23-derived-canon-salvage-session-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-21"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
       "path": "docs/planning/2026-06-23-residual-gate-register.md",
       "message": "Documento stale: revisione scaduta il 2026-09-21"
     },
@@ -1929,12 +2223,6 @@
     {
       "level": "warning",
       "code": "stale_document",
-      "path": "docs/planning/2026-06-24-form-pulse-trait-v2-coverage-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-22"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
       "path": "docs/planning/2026-06-28-gap2-next-block-mechanics-proposal.md",
       "message": "Documento stale: revisione scaduta il 2026-09-26"
     },
@@ -1953,12 +2241,6 @@
     {
       "level": "warning",
       "code": "stale_document",
-      "path": "docs/planning/2026-06-29-derived-canon-reproducibility-arc-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-27"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
       "path": "docs/planning/2026-06-29-gap2-block3-mechanics-proposal.md",
       "message": "Documento stale: revisione scaduta il 2026-09-27"
     },
@@ -1966,12 +2248,6 @@
       "level": "warning",
       "code": "stale_document",
       "path": "docs/planning/2026-06-29-session-closeout.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-27"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-06-29-session-handoff.md",
       "message": "Documento stale: revisione scaduta il 2026-09-27"
     },
     {
@@ -1989,102 +2265,6 @@
     {
       "level": "warning",
       "code": "stale_document",
-      "path": "docs/planning/2026-06-30-session-handoff-aa01-codex-aisim.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-28"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-06-30-session-handoff-closeout-residuals.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-28"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-06-30-session-handoff-lethal-flip-grilling.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-28"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-06-30-session-handoff-tier2-infra-closeout.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-28"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-07-01-session-handoff-fc1-tier2-o8-closeout.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-29"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-07-01-session-handoff-grilling-value-picks-drained.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-29"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-07-01-session-handoff-spec-f-auth-isolation.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-29"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-07-01-session-handoff-spec-f-fc1-resync.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-29"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-07-01-session-handoff-spec-f-import.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-29"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-07-01-session-handoff-tkt-p6-tier1-spec-f-b4.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-29"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-07-01-session-handoff-w5-d8-w6-close.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-29"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-07-01-session-handoff-w5-inc123.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-29"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-07-01-session-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-29"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-07-02-session-handoff-w5-graded-close.md",
-      "message": "Documento stale: revisione scaduta il 2026-09-30"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-07-03-fase2c-grid-wiring-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-10-01"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
-      "path": "docs/planning/2026-07-04-tkt-p6-ap3-closure-handoff.md",
-      "message": "Documento stale: revisione scaduta il 2026-10-02"
-    },
-    {
-      "level": "warning",
-      "code": "stale_document",
       "path": "docs/planning/2026-07-06-sistema-zone-defense-spec-draft.md",
       "message": "Documento stale: revisione scaduta il 2026-10-04"
     },
@@ -2093,6 +2273,12 @@
       "code": "stale_document",
       "path": "docs/planning/2026-07-14-content-substrate-census.md",
       "message": "Documento stale: revisione scaduta il 2026-10-12"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/planning/EVO_FINAL_DESIGN_SOURCE_AUTHORITY_MAP.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-03"
     },
     {
       "level": "warning",
@@ -2519,6 +2705,12 @@
       "code": "stale_document",
       "path": "docs/process/feedback_collection_pipeline.md",
       "message": "Documento stale: revisione scaduta il 2026-07-11"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "docs/process/incident_reporting_table.md",
+      "message": "Documento stale: revisione scaduta il 2026-12-07"
     },
     {
       "level": "warning",
@@ -3938,27 +4130,27 @@
     },
     {
       "level": "warning",
-      "code": "unregistered_document",
+      "code": "stale_document",
       "path": "docs/ops/backend-components-inventory.md",
-      "message": "Documento con frontmatter governato (doc_status) assente dal registry."
+      "message": "Documento stale: revisione scaduta il 2026-09-26"
     },
     {
       "level": "warning",
-      "code": "unregistered_document",
-      "path": "docs/planning/2026-07-14-r1-trait-stub-authoring-istruttoria.md",
-      "message": "Documento con frontmatter governato (doc_status) assente dal registry."
-    },
-    {
-      "level": "warning",
-      "code": "unregistered_document",
+      "code": "stale_document",
       "path": "docs/planning/2026-07-14-r1-v2-trait-stub-authoring-corrected.md",
-      "message": "Documento con frontmatter governato (doc_status) assente dal registry."
+      "message": "Documento stale: revisione scaduta il 2026-10-12"
     },
     {
       "level": "warning",
-      "code": "unregistered_document",
+      "code": "stale_document",
       "path": "docs/superpowers/specs/2026-07-04-ai-los-repositioning-design.md",
-      "message": "Documento con frontmatter governato (doc_status) assente dal registry."
+      "message": "Documento stale: revisione scaduta il 2026-10-02"
+    },
+    {
+      "level": "warning",
+      "code": "stale_document",
+      "path": "reports/asset_sourcing_audit_2026-04-18.md",
+      "message": "Documento stale: revisione scaduta il 2026-07-17"
     },
     {
       "level": "warning",
@@ -3977,6 +4169,150 @@
       "code": "broken_doc_pin",
       "path": "docs/planning/2026-05-10-tkt-bond-hud-surface-frontend-handoff.md",
       "message": "citato da apps/backend/services/combat/bondReactionTrigger.js:275, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-06-02-full-loop-build-handoff.md",
+      "message": "citato da BACKLOG.md:30, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-06-02-full-loop-fase2-handoff.md",
+      "message": "citato da COMPACT_CONTEXT.md:196, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-06-02-goal-master-session-handoff.md",
+      "message": "citato da BACKLOG.md:22, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-06-09-maintenance-hygiene-handoff.md",
+      "message": "citato da CLAUDE.md:232, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-06-09-reconstruction-residuals-closure-handoff.md",
+      "message": "citato da CLAUDE.md:231, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-06-10-mega-session-closure-handoff.md",
+      "message": "citato da COMPACT_CONTEXT.md:168, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-06-14-issue-2746-coop-ws-closure-handoff.md",
+      "message": "citato da BACKLOG.md:1041, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-06-16-session-handoff.md",
+      "message": "citato da CLAUDE.md:227, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-06-17-session-handoff-continuation.md",
+      "message": "citato da CLAUDE.md:223, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-06-17-session-handoff.md",
+      "message": "citato da CLAUDE.md:225, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-06-18-session-handoff.md",
+      "message": "citato da CLAUDE.md:217, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-06-20-pe-ratio-contestedness-switch-handoff.md",
+      "message": "citato da BACKLOG.md:235, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-06-22-session-handoff.md",
+      "message": "citato da COMPACT_CONTEXT.md:132, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-06-29-derived-canon-reproducibility-arc-handoff.md",
+      "message": "citato da BACKLOG.md:49, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-06-29-session-handoff.md",
+      "message": "citato da CLAUDE.md:205, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-06-30-session-handoff-tier2-infra-closeout.md",
+      "message": "citato da COMPACT_CONTEXT.md:110, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-07-01-session-handoff-grilling-value-picks-drained.md",
+      "message": "citato da COMPACT_CONTEXT.md:84, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-07-01-session-handoff-spec-f-auth-isolation.md",
+      "message": "citato da BACKLOG.md:407, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-07-01-session-handoff-spec-f-fc1-resync.md",
+      "message": "citato da COMPACT_CONTEXT.md:56, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-07-01-session-handoff-spec-f-import.md",
+      "message": "citato da COMPACT_CONTEXT.md:71, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-07-01-session-handoff-w5-d8-w6-close.md",
+      "message": "citato da BACKLOG.md:113, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-07-01-session-handoff.md",
+      "message": "citato da BACKLOG.md:109, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-07-02-session-handoff-w5-graded-close.md",
+      "message": "citato da COMPACT_CONTEXT.md:33, non esiste su disco"
+    },
+    {
+      "level": "warning",
+      "code": "broken_doc_pin",
+      "path": "docs/planning/2026-07-03-fase2c-grid-wiring-handoff.md",
+      "message": "citato da BACKLOG.md:36, non esiste su disco"
     }
   ],
   "doc_pins": {
