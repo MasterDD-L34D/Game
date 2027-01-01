@@ -59,3 +59,12 @@ Quando Codex lavora in questo repository:
 All’inizio della sessione Codex:
 Per favore leggi e applica .ai/BOOT_PROFILE.md.
 Conferma quando l’ambiente è pronto.
+
+## Riusa prima di costruire
+
+Prima di costruire un sistema nuovo: cerca nel repo uno esistente da riusare o estendere (grep dei nomi, cartella dei sistemi, documenti di design). Se ne esiste uno simile, estendilo; se costruisci comunque un sistema nuovo, scrivi nella PR perche' il vecchio non basta.
+
+**Prompt di controllo:**
+> Rivedi l'architettura del codice e indica le aree da consolidare o ottimizzare:
+> cosa, perche' in parole semplici, e il rischio per il progetto.
+> Cerca soprattutto sistemi duplicati.
